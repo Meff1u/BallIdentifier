@@ -851,7 +851,7 @@
         "id": 531,
         "common_value": "4",
         "cc": "1,600",
-        "demand": "A",
+        "demand": "C",
         "collectors": ["1094973531223248969"]
     },
     "Antarctica": {
