@@ -1,6 +1,14 @@
 {
     "changes": [
         {
+            "timestamp": "1795954461",
+            "type": "dex",
+            "dex": "Ballsdex",
+            "changes": [
+                "Japanese Empire: demand C → B"
+            ]
+        },
+        {
             "timestamp": "1795913208",
             "type": "dex",
             "dex": "Ballsdex",
