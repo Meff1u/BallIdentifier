@@ -21,7 +21,7 @@ const MAX_AGE = 10 * 60; // seconds: Ballsdex codes must be exchanged within 10 
 const OWNER_ID = "334411435633541121";
 const SCOPES = "self:read player:read catalog:read";
 // The owner's sign-in also loads the official specials list and market data for everyone
-const OWNER_SCOPES = `${SCOPES} market:read`;
+const OWNER_SCOPES = `${SCOPES} market:read tradeboard:read`;
 
 function callbackUri(event) {
     const host = String(event.headers?.host || "");
