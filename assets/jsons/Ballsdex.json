@@ -8,6 +8,11 @@
         "cc": "850",
         "common_value": "15"
     },
+    "Game Token": {
+        "rarity": 0.5,
+        "artist": "froggo",
+        "id": 562
+    },
     "British Empire": {
         "rarity": 1,
         "artist": "Cattitan",
