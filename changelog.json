@@ -1,6 +1,14 @@
 {
     "changes": [
         {
+            "timestamp": "1796562194",
+            "type": "dex",
+            "dex": "Ballsdex",
+            "changes": [
+                "Finland: temporary frame art"
+            ]
+        },
+        {
             "timestamp": "1796219324",
             "type": "dex",
             "dex": "Ballsdex",
