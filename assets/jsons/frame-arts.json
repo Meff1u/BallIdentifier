@@ -2,5 +2,9 @@
     "Finland": {
         "artist": "_finland_",
         "hash": "48000fc000d8380fb7fcf7ffe020401a7c07bfe49ffe41f9e41c5c08c1a41ebe077fc87ff80ffefc3f9fc1f3f003bc000000"
+    },
+    "Romania": {
+        "artist": "comrad_haix",
+        "hash": "15c001fe001ff003ffe03fff02f5e007fc04fde047ef803f8007f800febe0403e4c3fe681fc585fc73ffe76f9e3c30c00000"
     }
 }
