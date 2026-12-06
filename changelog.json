@@ -1,6 +1,19 @@
 {
     "changes": [
         {
+            "timestamp": "1796563227",
+            "type": "dex",
+            "dex": "Ballsdex",
+            "changes": [
+                "New collectible: Game Token (T0.5)",
+                "Myanmar: new spawn art, artist bloxtales → perilouspokey, the old art moved to Previous arts",
+                "Golden Horde: new spawn art, artist ._themagicalflame_. → rodri_1223, the old art moved to Previous arts",
+                "Romania: the old art moved to Previous arts",
+                "Yugoslavia: the old art moved to Previous arts",
+                "Scotland: the old art moved to Previous arts"
+            ]
+        },
+        {
             "timestamp": "1796562194",
             "type": "dex",
             "dex": "Ballsdex",
