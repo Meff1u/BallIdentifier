@@ -4,6 +4,11 @@
         "artist": "abdo",
         "id": 375
     },
+    "Christendom": {
+        "rarity": 1,
+        "artist": "chen",
+        "id": 1000
+    },
     "International Union of Earth": {
         "rarity": 1,
         "artist": "chen",
@@ -64,6 +69,11 @@
         "artist": "alexmaster097",
         "id": 455
     },
+    "Zenith Confederacy": {
+        "rarity": 2,
+        "artist": "WufflyTime",
+        "id": 845
+    },
     "American Empire": {
         "rarity": 3,
         "artist": "abdo",
@@ -104,6 +114,11 @@
         "artist": "abdo",
         "id": 143
     },
+    "Technocratic Government and Affairs Organization": {
+        "rarity": 4,
+        "artist": "Sauronlegrand",
+        "id": 790
+    },
     "Third German Reich": {
         "rarity": 4,
         "artist": "abdo",
@@ -124,10 +139,10 @@
         "artist": "chen",
         "id": 385
     },
-    "German Empire": {
-        "rarity": 8,
-        "artist": "abdo",
-        "id": 141
+    "Technocratic Empire of Germany": {
+        "rarity": 7,
+        "artist": "Guilherme De Orleans e Bragança",
+        "id": 843
     },
     "Lost City of Atlantis": {
         "rarity": 9,
@@ -164,6 +179,21 @@
         "artist": "abdo",
         "id": 310
     },
+    "Commonwealth of Nations": {
+        "rarity": 12,
+        "artist": "geo8ight_37047",
+        "id": 901
+    },
+    "German Empire": {
+        "rarity": 12,
+        "artist": "abdo",
+        "id": 141
+    },
+    "International Organization of Turkic Culture": {
+        "rarity": 12,
+        "artist": "srerthe7141st",
+        "id": 939
+    },
     "NATO": {
         "rarity": 12,
         "artist": "chen",
@@ -199,10 +229,20 @@
         "artist": "chen",
         "id": 699
     },
+    "European Commonwealth": {
+        "rarity": 19,
+        "artist": "RIDDLE",
+        "id": 787
+    },
     "Yuan Dynasty": {
         "rarity": 19,
         "artist": "chen",
         "id": 264
+    },
+    "Neo-Egyptian Empire": {
+        "rarity": 21,
+        "artist": "James Ballard",
+        "id": 844
     },
     "Zhou Dynasty": {
         "rarity": 21,
@@ -218,11 +258,6 @@
         "rarity": 23,
         "artist": "chen",
         "id": 665
-    },
-    "Grand Duchy of Lithuania": {
-        "rarity": 23,
-        "artist": "chen",
-        "id": 399
     },
     "Dacian Kingdom": {
         "rarity": 24,
@@ -251,13 +286,18 @@
     },
     "Kushan Empire": {
         "rarity": 29,
-        "artist": "chen",
+        "artist": "Jordyn113",
         "id": 710
     },
     "Babylonian Empire": {
         "rarity": 31,
         "artist": "chen",
         "id": 727
+    },
+    "New Japan": {
+        "rarity": 31,
+        "artist": "Lewis Designs",
+        "id": 841
     },
     "United States of America": {
         "rarity": 31,
@@ -278,6 +318,11 @@
         "rarity": 32,
         "artist": "abdo",
         "id": 140
+    },
+    "Dutch Empire": {
+        "rarity": 33,
+        "artist": "chen",
+        "id": 874
     },
     "County of Edessa": {
         "rarity": 34,
@@ -304,6 +349,11 @@
         "artist": "chen",
         "id": 658
     },
+    "Kalmar Union": {
+        "rarity": 35,
+        "artist": "abdo",
+        "id": 187
+    },
     "Kingdom of Aragon": {
         "rarity": 35,
         "artist": "chen",
@@ -314,10 +364,20 @@
         "artist": "abdo",
         "id": 149
     },
-    "Scandinavia": {
-        "rarity": 35,
-        "artist": "abdo",
-        "id": 187
+    "Avar Khaganate": {
+        "rarity": 36,
+        "artist": "chen",
+        "id": 935
+    },
+    "Aztec Empire": {
+        "rarity": 36,
+        "artist": "Virgulillo",
+        "id": 776
+    },
+    "Central African Union": {
+        "rarity": 36,
+        "artist": "The Stellar Srategist",
+        "id": 788
     },
     "Golden Horde": {
         "rarity": 36,
@@ -339,6 +399,16 @@
         "artist": "chen",
         "id": 278
     },
+    "The Empire of the Sahara": {
+        "rarity": 37,
+        "artist": "chen",
+        "id": 895
+    },
+    "Union of Soviet Socialist Republics (1922–1923": {
+        "rarity": 38,
+        "artist": "chen",
+        "id": 830
+    },
     "Spanish Empire": {
         "rarity": 40,
         "artist": "abdo",
@@ -348,6 +418,16 @@
         "rarity": 41,
         "artist": "chen",
         "id": 627
+    },
+    "First Bulgarian Empire": {
+        "rarity": 41,
+        "artist": "chen",
+        "id": 894
+    },
+    "Ghaznavid Empire": {
+        "rarity": 41,
+        "artist": "chen",
+        "id": 809
     },
     "Hunnic Empire": {
         "rarity": 41,
@@ -363,6 +443,11 @@
         "rarity": 41,
         "artist": "chen",
         "id": 590
+    },
+    "Pecheneg Khanate": {
+        "rarity": 42,
+        "artist": "chen",
+        "id": 962
     },
     "Austrian Empire": {
         "rarity": 43,
@@ -384,10 +469,20 @@
         "artist": "chen",
         "id": 679
     },
+    "Organisation of Islamic Cooperation": {
+        "rarity": 43,
+        "artist": "chen",
+        "id": 1001
+    },
     "Second Mexican Empire": {
         "rarity": 43,
         "artist": "chen",
         "id": 337
+    },
+    "Grand Duchy of Lithuania": {
+        "rarity": 44,
+        "artist": "chen",
+        "id": 399
     },
     "Hittite Empire": {
         "rarity": 44,
@@ -406,7 +501,7 @@
     },
     "Polish-Lithuanian Commonwealth": {
         "rarity": 44,
-        "artist": "abdo",
+        "artist": "abdo and chen",
         "id": 159
     },
     "Pan-Celtics": {
@@ -414,20 +509,45 @@
         "artist": "chen",
         "id": 705
     },
+    "Princedom of Kabardia": {
+        "rarity": 45,
+        "artist": "chen",
+        "id": 814
+    },
     "Union of South American Nations": {
         "rarity": 45,
         "artist": "chen",
         "id": 748
+    },
+    "Bengal Sultanate": {
+        "rarity": 46,
+        "artist": "chen",
+        "id": 908
     },
     "Confederate States of America": {
         "rarity": 46,
         "artist": "chen",
         "id": 208
     },
+    "Gauls": {
+        "rarity": 46,
+        "artist": "chen",
+        "id": 773
+    },
+    "Greater Vietnam": {
+        "rarity": 46,
+        "artist": "Maharliya_Republic",
+        "id": 786
+    },
     "New Republic of Brazil": {
         "rarity": 46,
         "artist": "chen",
         "id": 737
+    },
+    "Kingdom of Jerusalem": {
+        "rarity": 47,
+        "artist": "chen",
+        "id": 884
     },
     "Mali Empire": {
         "rarity": 47,
@@ -454,6 +574,16 @@
         "artist": "wikimedia commons",
         "id": 238
     },
+    "Indonesian Empire": {
+        "rarity": 48,
+        "artist": "Human Man",
+        "id": 785
+    },
+    "Khwarazmian Empire": {
+        "rarity": 48,
+        "artist": "chen",
+        "id": 885
+    },
     "Portuguese Empire": {
         "rarity": 48,
         "artist": "abdo",
@@ -468,6 +598,11 @@
         "rarity": 49,
         "artist": "Alagremm",
         "id": 502
+    },
+    "Shaki Khanate": {
+        "rarity": 49,
+        "artist": "chen",
+        "id": 804
     },
     "Sultanate of Sulu": {
         "rarity": 49,
@@ -489,15 +624,40 @@
         "artist": "abdo",
         "id": 252
     },
+    "Seljuk Empire": {
+        "rarity": 51,
+        "artist": "chen",
+        "id": 807
+    },
+    "Chushi Gangdruk": {
+        "rarity": 52,
+        "artist": "chen",
+        "id": 927
+    },
     "Holy Roman Empire": {
         "rarity": 52,
         "artist": "chen",
         "id": 165
     },
+    "Kuban People's Republic": {
+        "rarity": 52,
+        "artist": "chen",
+        "id": 870
+    },
+    "Sultanate of Rum": {
+        "rarity": 52,
+        "artist": "chen",
+        "id": 952
+    },
     "Timurid Empire": {
         "rarity": 52,
         "artist": "chen",
         "id": 482
+    },
+    "Almohad Caliphate": {
+        "rarity": 53,
+        "artist": "chen",
+        "id": 767
     },
     "Empire of China": {
         "rarity": 53,
@@ -526,7 +686,7 @@
     },
     "Phoenicia": {
         "rarity": 53,
-        "artist": "chen",
+        "artist": "Dimka_Yazov",
         "id": 720
     },
     "Russian Soviet Federative Socialist Republic": {
@@ -534,7 +694,7 @@
         "artist": "abdo",
         "id": 285
     },
-    "Sassanid Empire": {
+    "Sasanian Empire": {
         "rarity": 53,
         "artist": "chen",
         "id": 481
@@ -548,6 +708,26 @@
         "rarity": 54,
         "artist": "chen",
         "id": 396
+    },
+    "East African Community": {
+        "rarity": 54,
+        "artist": "chen",
+        "id": 784
+    },
+    "Flags of the World (FOTW": {
+        "rarity": 54,
+        "artist": "srerthe7141st",
+        "id": 979
+    },
+    "Kingdom of Georgia (1089–1125": {
+        "rarity": 54,
+        "artist": "chen",
+        "id": 836
+    },
+    "Margraviate of Moravia": {
+        "rarity": 54,
+        "artist": "chen",
+        "id": 933
     },
     "Russia": {
         "rarity": 54,
@@ -584,15 +764,55 @@
         "artist": "abdo",
         "id": 152
     },
+    "Free Iran": {
+        "rarity": 55,
+        "artist": "Mattias Fiore",
+        "id": 789
+    },
+    "Han Dynasty": {
+        "rarity": 55,
+        "artist": "chen",
+        "id": 801
+    },
+    "Nogai Horde": {
+        "rarity": 55,
+        "artist": "chen",
+        "id": 943
+    },
+    "United Provinces of New Granada": {
+        "rarity": 55,
+        "artist": "chen",
+        "id": 913
+    },
     "Byzantine Empire": {
         "rarity": 56,
         "artist": "abdo",
         "id": 242
     },
+    "Hasan-Jalalyan Dynasty": {
+        "rarity": 56,
+        "artist": "chen",
+        "id": 803
+    },
+    "Iroquois Confederacy": {
+        "rarity": 56,
+        "artist": "chen",
+        "id": 798
+    },
     "Joseon Dynasty": {
         "rarity": 56,
         "artist": "chen",
         "id": 619
+    },
+    "Kingdom of Artsakh": {
+        "rarity": 56,
+        "artist": "chen",
+        "id": 905
+    },
+    "Saffarid Dynasty": {
+        "rarity": 56,
+        "artist": "chen",
+        "id": 883
     },
     "Aboriginal Australians": {
         "rarity": 57,
@@ -603,6 +823,11 @@
         "rarity": 57,
         "artist": "chen",
         "id": 704
+    },
+    "Caliphate of Córdoba": {
+        "rarity": 57,
+        "artist": "chen",
+        "id": 766
     },
     "Essex": {
         "rarity": 57,
@@ -619,6 +844,21 @@
         "artist": "chen",
         "id": 696
     },
+    "Qara Qoyunlu": {
+        "rarity": 57,
+        "artist": "chen",
+        "id": 833
+    },
+    "Republic of Formosa": {
+        "rarity": 57,
+        "artist": "chen",
+        "id": 864
+    },
+    "Republic of Maryland": {
+        "rarity": 57,
+        "artist": "chen",
+        "id": 891
+    },
     "South Korea": {
         "rarity": 57,
         "artist": "abdo",
@@ -628,6 +868,11 @@
         "rarity": 58,
         "artist": "chen",
         "id": 456
+    },
+    "Aq Qoyunlu": {
+        "rarity": 58,
+        "artist": "chen",
+        "id": 832
     },
     "Durrani Empire": {
         "rarity": 58,
@@ -639,6 +884,11 @@
         "artist": "chen",
         "id": 338
     },
+    "Free and Independent State of Cundinamarca": {
+        "rarity": 58,
+        "artist": "chen",
+        "id": 912
+    },
     "Kingdom of Iha": {
         "rarity": 58,
         "artist": "chen",
@@ -649,10 +899,25 @@
         "artist": "chen",
         "id": 663
     },
+    "Principality of Transylvania": {
+        "rarity": 58,
+        "artist": "chen",
+        "id": 882
+    },
+    "Republic of Upper Canada": {
+        "rarity": 58,
+        "artist": "chen",
+        "id": 926
+    },
     "Romanian National Legionary State": {
         "rarity": 58,
         "artist": "abdo",
         "id": 311
+    },
+    "Sarukhanid Dynasty": {
+        "rarity": 58,
+        "artist": "chen",
+        "id": 974
     },
     "Umayyad Caliphate": {
         "rarity": 58,
@@ -664,55 +929,115 @@
         "artist": "chen",
         "id": 480
     },
-    "Al Qaeda": {
-        "rarity": 59,
-        "artist": "abdo",
-        "id": 225
-    },
     "Canaan": {
         "rarity": 59,
         "artist": "chen",
         "id": 719
+    },
+    "Caucasian Albania": {
+        "rarity": 59,
+        "artist": "chen",
+        "id": 906
     },
     "Cornwall": {
         "rarity": 59,
         "artist": "chen",
         "id": 678
     },
+    "Duchy of Silesia": {
+        "rarity": 59,
+        "artist": "chen",
+        "id": 988
+    },
     "Dutch New Guinea": {
         "rarity": 59,
         "artist": "chen",
         "id": 629
+    },
+    "Fatimid Caliphate": {
+        "rarity": 59,
+        "artist": "aegon-the-befuddled",
+        "id": 808
+    },
+    "Florentine Republic": {
+        "rarity": 59,
+        "artist": "theyoungexpierenceisacuck",
+        "id": 824
+    },
+    "Italian Social Republic": {
+        "rarity": 59,
+        "artist": "theyoungexpierenceisacuck",
+        "id": 827
     },
     "Japan": {
         "rarity": 59,
         "artist": "abdo",
         "id": 86
     },
+    "Khanate of Khiva": {
+        "rarity": 59,
+        "artist": "chen",
+        "id": 869
+    },
     "Kilwa Sultanate": {
         "rarity": 59,
         "artist": "chen",
         "id": 549
+    },
+    "Kingdom of Cayor": {
+        "rarity": 59,
+        "artist": "chen",
+        "id": 899
     },
     "Serbian Empire": {
         "rarity": 59,
         "artist": "chen",
         "id": 430
     },
+    "Terengganu Sultanate": {
+        "rarity": 59,
+        "artist": "chen",
+        "id": 892
+    },
     "Tokyo": {
         "rarity": 59,
         "artist": "chen",
         "id": 763
+    },
+    "Argentine Confederation": {
+        "rarity": 60,
+        "artist": "da_real_ellajun",
+        "id": 831
+    },
+    "Empire of Nicaea": {
+        "rarity": 60,
+        "artist": "chen",
+        "id": 806
     },
     "Ilkhanate": {
         "rarity": 60,
         "artist": "chen",
         "id": 263
     },
+    "Karamanid Dynasty": {
+        "rarity": 60,
+        "artist": "chen",
+        "id": 953
+    },
+    "Kingdom of Champasak": {
+        "rarity": 60,
+        "artist": "chen",
+        "id": 886
+    },
     "Kingdom of Galicia": {
         "rarity": 60,
         "artist": "chen",
         "id": 751
+    },
+    "Kingdom of Loango": {
+        "rarity": 60,
+        "artist": "chen",
+        "id": 877
     },
     "Konbaung Dynasty": {
         "rarity": 60,
@@ -724,15 +1049,60 @@
         "artist": "chen",
         "id": 589
     },
+    "Neutral Moresnet": {
+        "rarity": 60,
+        "artist": "chen",
+        "id": 872
+    },
+    "Principality of Mingrelia": {
+        "rarity": 60,
+        "artist": "chen",
+        "id": 835
+    },
+    "Republic of Salé": {
+        "rarity": 60,
+        "artist": "chen",
+        "id": 896
+    },
     "Upper Mustang": {
         "rarity": 60,
         "artist": "chen",
         "id": 709
     },
+    "Croatian Republic of Herzeg-Bosnia": {
+        "rarity": 62,
+        "artist": "chen",
+        "id": 866
+    },
     "Hephthalite Empire": {
         "rarity": 62,
         "artist": "chen",
         "id": 581
+    },
+    "Kievan Rus'": {
+        "rarity": 62,
+        "artist": "Pedro_Henrique",
+        "id": 792
+    },
+    "Kingdom of Kotte": {
+        "rarity": 62,
+        "artist": "chen",
+        "id": 900
+    },
+    "Kingdom of Navarre": {
+        "rarity": 62,
+        "artist": "chen",
+        "id": 997
+    },
+    "Kingdom of Seville": {
+        "rarity": 62,
+        "artist": "chen",
+        "id": 950
+    },
+    "Kingdom of the Two Sicilies": {
+        "rarity": 62,
+        "artist": "chen",
+        "id": 771
     },
     "Nguyễn Dynasty": {
         "rarity": 62,
@@ -744,6 +1114,11 @@
         "artist": "chen",
         "id": 691
     },
+    "Senegambia": {
+        "rarity": 62,
+        "artist": "chen",
+        "id": 987
+    },
     "Siberia": {
         "rarity": 62,
         "artist": "chen",
@@ -753,6 +1128,21 @@
         "rarity": 63,
         "artist": "chen",
         "id": 602
+    },
+    "Beylik of Aydin": {
+        "rarity": 63,
+        "artist": "chen",
+        "id": 973
+    },
+    "Beylik of Teke": {
+        "rarity": 63,
+        "artist": "chen",
+        "id": 975
+    },
+    "Emirate of Abdelkader": {
+        "rarity": 63,
+        "artist": "chen",
+        "id": 904
     },
     "Federated Malay States": {
         "rarity": 63,
@@ -764,6 +1154,16 @@
         "artist": "abdo",
         "id": 73
     },
+    "Norway (872–1397": {
+        "rarity": 63,
+        "artist": "chen",
+        "id": 820
+    },
+    "Ottoman Syria": {
+        "rarity": 63,
+        "artist": "chen",
+        "id": 889
+    },
     "United Provinces of the Río de la Plata": {
         "rarity": 63,
         "artist": "chen",
@@ -774,10 +1174,30 @@
         "artist": "chen",
         "id": 726
     },
+    "Delian League": {
+        "rarity": 64,
+        "artist": "stealing rat",
+        "id": 813
+    },
+    "Kingdom of Hawaiʻi": {
+        "rarity": 64,
+        "artist": "chen",
+        "id": 989
+    },
     "Majapahit": {
         "rarity": 64,
         "artist": "chen",
         "id": 626
+    },
+    "Navajo Nation": {
+        "rarity": 64,
+        "artist": "chen",
+        "id": 799
+    },
+    "Paris Commune": {
+        "rarity": 64,
+        "artist": "theyoungexpierenceisacuck",
+        "id": 999
     },
     "Principality of Serbia": {
         "rarity": 64,
@@ -809,6 +1229,21 @@
         "artist": "chen",
         "id": 690
     },
+    "Empire of Trebizond": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 812
+    },
+    "Hanthawaddy Kingdom": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 897
+    },
+    "Kingdom of Bosnia": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 957
+    },
     "Kingdom of Cyprus": {
         "rarity": 65,
         "artist": "chen",
@@ -818,6 +1253,11 @@
         "rarity": 65,
         "artist": "chen",
         "id": 731
+    },
+    "New England": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 840
     },
     "Northern Territory": {
         "rarity": 65,
@@ -829,15 +1269,35 @@
         "artist": "abdo",
         "id": 312
     },
+    "Principality of Samtskhe": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 815
+    },
+    "Republic of Siena": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 942
+    },
+    "Sultanate of Gowa": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 802
+    },
     "Tang Dynasty": {
         "rarity": 65,
         "artist": "chen",
         "id": 260
     },
-    "French Empire": {
+    "Visigothic Kingdom": {
+        "rarity": 65,
+        "artist": "chen",
+        "id": 772
+    },
+    "Candar Dynasty": {
         "rarity": 66,
         "artist": "chen",
-        "id": 364
+        "id": 954
     },
     "Kingdom of Sikkim": {
         "rarity": 66,
@@ -854,6 +1314,11 @@
         "artist": "abdo",
         "id": 83
     },
+    "Second French Empire": {
+        "rarity": 66,
+        "artist": "chen",
+        "id": 364
+    },
     "Tsardom of Russia": {
         "rarity": 66,
         "artist": "abdo",
@@ -868,6 +1333,21 @@
         "rarity": 67,
         "artist": "abdo",
         "id": 228
+    },
+    "Asturias": {
+        "rarity": 67,
+        "artist": "chen",
+        "id": 951
+    },
+    "Duchy of Podolia": {
+        "rarity": 67,
+        "artist": "chen",
+        "id": 976
+    },
+    "First Republic of Iraq": {
+        "rarity": 67,
+        "artist": "chen",
+        "id": 888
     },
     "France": {
         "rarity": 67,
@@ -889,10 +1369,25 @@
         "artist": "chen",
         "id": 684
     },
+    "Komi Republic": {
+        "rarity": 67,
+        "artist": "chen",
+        "id": 991
+    },
     "Louisiana": {
         "rarity": 67,
         "artist": "abdo",
         "id": 652
+    },
+    "Nakhichevan Khanate": {
+        "rarity": 67,
+        "artist": "chen",
+        "id": 834
+    },
+    "Prussia (1918–1933": {
+        "rarity": 67,
+        "artist": "chen",
+        "id": 958
     },
     "State of Finland": {
         "rarity": 67,
@@ -914,6 +1409,16 @@
         "artist": "chen",
         "id": 336
     },
+    "France (1365–1794": {
+        "rarity": 68,
+        "artist": "chen",
+        "id": 821
+    },
+    "Kingdom of Castile": {
+        "rarity": 68,
+        "artist": "chen",
+        "id": 768
+    },
     "Kingdom of Sicily": {
         "rarity": 68,
         "artist": "chen",
@@ -934,6 +1439,21 @@
         "artist": "abdo",
         "id": 186
     },
+    "Republic of Burma": {
+        "rarity": 68,
+        "artist": "chen",
+        "id": 842
+    },
+    "Republic of the Rio Grande": {
+        "rarity": 68,
+        "artist": "chen",
+        "id": 875
+    },
+    "Union of African States": {
+        "rarity": 68,
+        "artist": "chen",
+        "id": 928
+    },
     "Australia": {
         "rarity": 69,
         "artist": "abdo",
@@ -944,10 +1464,25 @@
         "artist": "chen",
         "id": 468
     },
+    "Duchy of Burgundy": {
+        "rarity": 69,
+        "artist": "chen",
+        "id": 822
+    },
     "East Germany": {
         "rarity": 69,
         "artist": "chen",
         "id": 653
+    },
+    "Far Eastern Republic": {
+        "rarity": 69,
+        "artist": "chen",
+        "id": 944
+    },
+    "Friesland": {
+        "rarity": 69,
+        "artist": "chen",
+        "id": 805
     },
     "Israel": {
         "rarity": 69,
@@ -971,8 +1506,23 @@
     },
     "Malacca Sultanate": {
         "rarity": 69,
-        "artist": "indostinianlikeplanes13",
+        "artist": "yomwarayom",
         "id": 753
+    },
+    "Navarre": {
+        "rarity": 69,
+        "artist": "chen",
+        "id": 971
+    },
+    "Republic of Uhtua": {
+        "rarity": 69,
+        "artist": "chen",
+        "id": 963
+    },
+    "Riograndense Republic": {
+        "rarity": 69,
+        "artist": "chen",
+        "id": 775
     },
     "Siam": {
         "rarity": 69,
@@ -984,10 +1534,25 @@
         "artist": "chen",
         "id": 694
     },
+    "Artigas": {
+        "rarity": 70,
+        "artist": "chen",
+        "id": 863
+    },
     "Brazil": {
         "rarity": 70,
         "artist": "abdo",
         "id": 22
+    },
+    "British Protectorate of Egypt": {
+        "rarity": 70,
+        "artist": "tenisguy",
+        "id": 810
+    },
+    "Duchy of Tskhumi": {
+        "rarity": 70,
+        "artist": "chen",
+        "id": 816
     },
     "East Africa Protectorate": {
         "rarity": 70,
@@ -1009,6 +1574,16 @@
         "artist": "abdo",
         "id": 43
     },
+    "Kingdom of Murcia": {
+        "rarity": 70,
+        "artist": "chen",
+        "id": 946
+    },
+    "Lucania": {
+        "rarity": 70,
+        "artist": "chen",
+        "id": 996
+    },
     "Mataram Sultanate": {
         "rarity": 70,
         "artist": "indostinianlikeplanes13",
@@ -1024,6 +1599,11 @@
         "artist": "abdo",
         "id": 155
     },
+    "Regency of Carnaro": {
+        "rarity": 70,
+        "artist": "theyoungexpierenceisacuck",
+        "id": 1002
+    },
     "Republic of Egypt": {
         "rarity": 70,
         "artist": "chen",
@@ -1033,6 +1613,11 @@
         "rarity": 70,
         "artist": "chen",
         "id": 410
+    },
+    "Sultanate of Ternate": {
+        "rarity": 70,
+        "artist": "chen",
+        "id": 924
     },
     "Transcaucasia": {
         "rarity": 70,
@@ -1059,12 +1644,17 @@
         "artist": "RyanB-74",
         "id": 380
     },
+    "Kingdom of Beni Abbas": {
+        "rarity": 71,
+        "artist": "chen",
+        "id": 903
+    },
     "Kingdom of Hungary": {
         "rarity": 71,
         "artist": "chen",
         "id": 418
     },
-    "Korea": {
+    "Korean Empire": {
         "rarity": 71,
         "artist": "abdo",
         "id": 157
@@ -1079,15 +1669,40 @@
         "artist": "chen",
         "id": 718
     },
-    "Turkey": {
+    "Songhai Empire": {
+        "rarity": 71,
+        "artist": "Byzantine Enjoyer",
+        "id": 778
+    },
+    "Spanish Netherlands": {
+        "rarity": 71,
+        "artist": "chen",
+        "id": 855
+    },
+    "Türkiye": {
         "rarity": 71,
         "artist": "abdo",
         "id": 44
+    },
+    "Baja California": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 893
+    },
+    "Bangladesh (1971–1972": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 909
     },
     "Duchy of Brittany": {
         "rarity": 73,
         "artist": "chen",
         "id": 692
+    },
+    "Eritrea (1952–1962": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 878
     },
     "Hiraab Imamate": {
         "rarity": 73,
@@ -1109,10 +1724,40 @@
         "artist": "chen",
         "id": 538
     },
+    "Kingdom of Bohemia": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 932
+    },
+    "Kingdom of Haiti": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 881
+    },
+    "Novgorod Oblast": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 972
+    },
     "Pakistan": {
         "rarity": 73,
         "artist": "abdo",
         "id": 74
+    },
+    "Papal States": {
+        "rarity": 73,
+        "artist": "geo8ight_37047",
+        "id": 811
+    },
+    "Principality of Moldavia": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 797
+    },
+    "Republic of Cabinda": {
+        "rarity": 73,
+        "artist": "chen",
+        "id": 861
     },
     "Rubenid Dynasty": {
         "rarity": 73,
@@ -1134,6 +1779,11 @@
         "artist": "abdo",
         "id": 223
     },
+    "Nakhichevan Autonomous Soviet Socialist Republic": {
+        "rarity": 74,
+        "artist": "chen",
+        "id": 907
+    },
     "Sevastopol": {
         "rarity": 74,
         "artist": "chen",
@@ -1146,7 +1796,7 @@
     },
     "Warsaw Pact": {
         "rarity": 74,
-        "artist": "abdo",
+        "artist": "abdo and chen",
         "id": 245
     },
     "Allied Occupied Japan": {
@@ -1169,6 +1819,16 @@
         "artist": "chen",
         "id": 528
     },
+    "County of Flanders": {
+        "rarity": 75,
+        "artist": "chen",
+        "id": 854
+    },
+    "Duchy of Brabant": {
+        "rarity": 75,
+        "artist": "chen",
+        "id": 856
+    },
     "Emirate of Bukhara": {
         "rarity": 75,
         "artist": "chen",
@@ -1189,6 +1849,11 @@
         "artist": "chen",
         "id": 453
     },
+    "Hyderabad State": {
+        "rarity": 75,
+        "artist": "chen",
+        "id": 847
+    },
     "Khedivate of Egypt": {
         "rarity": 75,
         "artist": "abdo",
@@ -1204,10 +1869,25 @@
         "artist": "chen",
         "id": 404
     },
+    "Nicaragua (1852–1854": {
+        "rarity": 75,
+        "artist": "chen",
+        "id": 898
+    },
+    "Nieuwe Republiek": {
+        "rarity": 75,
+        "artist": "chen",
+        "id": 873
+    },
     "Okinawa": {
         "rarity": 75,
         "artist": "chen",
         "id": 762
+    },
+    "Persian Socialist Soviet Republic": {
+        "rarity": 75,
+        "artist": "chen",
+        "id": 837
     },
     "Republic of Molossia": {
         "rarity": 75,
@@ -1249,6 +1929,16 @@
         "artist": "chen",
         "id": 708
     },
+    "Chuvashia": {
+        "rarity": 76,
+        "artist": "chen",
+        "id": 819
+    },
+    "Hellenic Coast Guard": {
+        "rarity": 76,
+        "artist": "srerthe7141st",
+        "id": 955
+    },
     "Kingdom of Kongo": {
         "rarity": 76,
         "artist": "chen",
@@ -1269,10 +1959,30 @@
         "artist": "abdo",
         "id": 247
     },
+    "Mordovia": {
+        "rarity": 76,
+        "artist": "chen",
+        "id": 992
+    },
+    "Republic of Pisa": {
+        "rarity": 76,
+        "artist": "theyoungexpierenceisacuck",
+        "id": 823
+    },
     "Tui Tonga Empire": {
         "rarity": 76,
         "artist": "chen",
         "id": 634
+    },
+    "Udmurtia": {
+        "rarity": 76,
+        "artist": "chen",
+        "id": 994
+    },
+    "West Indies Federation": {
+        "rarity": 76,
+        "artist": "chen",
+        "id": 777
     },
     "Adygea": {
         "rarity": 77,
@@ -1284,6 +1994,16 @@
         "artist": "chen",
         "id": 472
     },
+    "Andalusia": {
+        "rarity": 77,
+        "artist": "chen",
+        "id": 970
+    },
+    "Austria (1919–1934": {
+        "rarity": 77,
+        "artist": "chen",
+        "id": 828
+    },
     "Balochistan": {
         "rarity": 77,
         "artist": "chen",
@@ -1293,6 +2013,11 @@
         "rarity": 77,
         "artist": "chen",
         "id": 593
+    },
+    "Jaffna Kingdom": {
+        "rarity": 77,
+        "artist": "chen",
+        "id": 867
     },
     "Kingdom of Greece": {
         "rarity": 77,
@@ -1334,6 +2059,11 @@
         "artist": "abdo",
         "id": 91
     },
+    "Umbria": {
+        "rarity": 77,
+        "artist": "chen",
+        "id": 940
+    },
     "United Arab Republic": {
         "rarity": 77,
         "artist": "abdo",
@@ -1343,6 +2073,11 @@
         "rarity": 77,
         "artist": "chen",
         "id": 542
+    },
+    "Austrian Netherlands": {
+        "rarity": 78,
+        "artist": "chen",
+        "id": 853
     },
     "Azad Kashmir": {
         "rarity": 78,
@@ -1379,6 +2114,11 @@
         "artist": "chen",
         "id": 519
     },
+    "First Hungarian Republic": {
+        "rarity": 78,
+        "artist": "tartarusgd1",
+        "id": 980
+    },
     "Imamate of Futa Jallon": {
         "rarity": 78,
         "artist": "chen",
@@ -1389,20 +2129,40 @@
         "artist": "chen",
         "id": 536
     },
+    "Kingdom of Easter Island": {
+        "rarity": 78,
+        "artist": "chen",
+        "id": 911
+    },
     "Kingdom of Italy": {
         "rarity": 78,
         "artist": "chen",
         "id": 214
+    },
+    "Kingdom of Naples": {
+        "rarity": 78,
+        "artist": "chen",
+        "id": 770
     },
     "Kingdom of Portugal": {
         "rarity": 78,
         "artist": "chen",
         "id": 491
     },
+    "Kingdom of Samudraya": {
+        "rarity": 78,
+        "artist": "ace0fspade777",
+        "id": 916
+    },
     "Median Empire": {
         "rarity": 78,
-        "artist": "chen",
+        "artist": "Judeo Mede",
         "id": 163
+    },
+    "Odesa Oblast": {
+        "rarity": 78,
+        "artist": "chen",
+        "id": 977
     },
     "Omani Empire": {
         "rarity": 78,
@@ -1434,6 +2194,21 @@
         "artist": "abdo",
         "id": 36
     },
+    "Veneto": {
+        "rarity": 78,
+        "artist": "chen",
+        "id": 961
+    },
+    "Almoravid Dynasty": {
+        "rarity": 79,
+        "artist": "chen",
+        "id": 769
+    },
+    "Arkhangelsk Oblast": {
+        "rarity": 79,
+        "artist": "chen",
+        "id": 967
+    },
     "Athens": {
         "rarity": 79,
         "artist": "chen",
@@ -1444,10 +2219,15 @@
         "artist": "abdo",
         "id": 2
     },
-    "Crimean Tatar": {
+    "Crimean Tartars": {
         "rarity": 79,
         "artist": "chen",
         "id": 452
+    },
+    "Goshen": {
+        "rarity": 79,
+        "artist": "chen",
+        "id": 865
     },
     "Gran Colombia": {
         "rarity": 79,
@@ -1469,6 +2249,11 @@
         "artist": "abdo",
         "id": 289
     },
+    "Kazan": {
+        "rarity": 79,
+        "artist": "chen",
+        "id": 984
+    },
     "Kingdom of Makuria": {
         "rarity": 79,
         "artist": "chen",
@@ -1483,6 +2268,11 @@
         "rarity": 79,
         "artist": "abdo",
         "id": 133
+    },
+    "Mountain Republic": {
+        "rarity": 79,
+        "artist": "chen",
+        "id": 781
     },
     "New York": {
         "rarity": 79,
@@ -1504,6 +2294,16 @@
         "artist": "chen",
         "id": 693
     },
+    "Piedmont": {
+        "rarity": 79,
+        "artist": "chen",
+        "id": 938
+    },
+    "Principality of Trinidad": {
+        "rarity": 79,
+        "artist": "chen",
+        "id": 910
+    },
     "Ajuran Sultanate": {
         "rarity": 80,
         "artist": "chen",
@@ -1519,10 +2319,30 @@
         "artist": "chen",
         "id": 533
     },
+    "Baden-Württemberg": {
+        "rarity": 80,
+        "artist": "chen",
+        "id": 860
+    },
+    "Barcelona": {
+        "rarity": 80,
+        "artist": "chen",
+        "id": 981
+    },
     "Belgrade": {
         "rarity": 80,
         "artist": "chen",
         "id": 429
+    },
+    "Brandenburg": {
+        "rarity": 80,
+        "artist": "chen",
+        "id": 859
+    },
+    "Cascadia": {
+        "rarity": 80,
+        "artist": "chen",
+        "id": 791
     },
     "Chechen Republic": {
         "rarity": 80,
@@ -1559,6 +2379,16 @@
         "artist": "chen",
         "id": 512
     },
+    "Karelia": {
+        "rarity": 80,
+        "artist": "chen",
+        "id": 850
+    },
+    "Khorezm People's Soviet Republic": {
+        "rarity": 80,
+        "artist": "srerthe7141st",
+        "id": 978
+    },
     "Kingdom of Hanover": {
         "rarity": 80,
         "artist": "chen",
@@ -1568,6 +2398,11 @@
         "rarity": 80,
         "artist": "chen",
         "id": 478
+    },
+    "Mari El": {
+        "rarity": 80,
+        "artist": "chen",
+        "id": 993
     },
     "People's Republic of Hungary": {
         "rarity": 80,
@@ -1594,10 +2429,25 @@
         "artist": "chen",
         "id": 351
     },
+    "Abkhaz Autonomous Soviet Socialist Republic": {
+        "rarity": 81,
+        "artist": "hubert210071",
+        "id": 846
+    },
+    "Adjarian Autonomous Soviet Socialist Republic": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 923
+    },
     "Agin-Buryat Okrug": {
         "rarity": 81,
         "artist": "chridtina7171",
         "id": 744
+    },
+    "Arequipa": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 925
     },
     "Batavian Republic": {
         "rarity": 81,
@@ -1613,6 +2463,11 @@
         "rarity": 81,
         "artist": "chen",
         "id": 516
+    },
+    "Duchy of Luxembourg": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 852
     },
     "Free City of Danzig": {
         "rarity": 81,
@@ -1634,6 +2489,16 @@
         "artist": "chen",
         "id": 397
     },
+    "Kemerovo Oblast": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 968
+    },
+    "Leinster": {
+        "rarity": 81,
+        "artist": "geo8ight_37047",
+        "id": 825
+    },
     "Mengjiang": {
         "rarity": 81,
         "artist": "chen",
@@ -1649,20 +2514,35 @@
         "artist": "chen",
         "id": 439
     },
-    "People's Republic of Romania": {
+    "Pskov Oblast": {
         "rarity": 81,
         "artist": "chen",
-        "id": 422
+        "id": 851
     },
     "Republic of The Rif": {
         "rarity": 81,
         "artist": "chen",
         "id": 505
     },
+    "Romagna": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 817
+    },
+    "Romanian People's Republic": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 422
+    },
     "Sardinia": {
         "rarity": 81,
         "artist": "chen",
         "id": 412
+    },
+    "Sovereign Military Order of Malta": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 818
     },
     "Sultanate of Nejd": {
         "rarity": 81,
@@ -1674,6 +2554,11 @@
         "artist": "chen",
         "id": 550
     },
+    "Ural Republic": {
+        "rarity": 81,
+        "artist": "chen",
+        "id": 849
+    },
     "Western Canada": {
         "rarity": 81,
         "artist": "chen",
@@ -1683,6 +2568,11 @@
         "rarity": 82,
         "artist": "chen",
         "id": 193
+    },
+    "Alash Autonomy": {
+        "rarity": 82,
+        "artist": "chen",
+        "id": 890
     },
     "Alexandria": {
         "rarity": 82,
@@ -1704,10 +2594,20 @@
         "artist": "chen",
         "id": 485
     },
+    "Central Lithuania": {
+        "rarity": 82,
+        "artist": "chen",
+        "id": 829
+    },
     "Czechoslovakia": {
         "rarity": 82,
-        "artist": "abdo",
+        "artist": "chen",
         "id": 160
+    },
+    "Duchy of Warsaw": {
+        "rarity": 82,
+        "artist": "hubert210071",
+        "id": 795
     },
     "Emirate of Harar": {
         "rarity": 82,
@@ -1729,10 +2629,20 @@
         "artist": "chen",
         "id": 449
     },
+    "Grande Comore": {
+        "rarity": 82,
+        "artist": "thellominkoo",
+        "id": 956
+    },
     "Helsinki": {
         "rarity": 82,
         "artist": "chen",
         "id": 392
+    },
+    "Kharkiv": {
+        "rarity": 82,
+        "artist": "chen",
+        "id": 985
     },
     "Kingdom of Afghanistan": {
         "rarity": 82,
@@ -1764,10 +2674,20 @@
         "artist": "chen",
         "id": 431
     },
+    "South Kasai": {
+        "rarity": 82,
+        "artist": "chen",
+        "id": 914
+    },
     "State of Aleppo": {
         "rarity": 82,
         "artist": "chen",
         "id": 477
+    },
+    "Talysh-Mughan Autonomous Republic": {
+        "rarity": 82,
+        "artist": "chen",
+        "id": 876
     },
     "Tatarstan": {
         "rarity": 82,
@@ -1778,6 +2698,11 @@
         "rarity": 82,
         "artist": "chen",
         "id": 745
+    },
+    "Tierra del Fuego": {
+        "rarity": 82,
+        "artist": "da_real_ellajun",
+        "id": 826
     },
     "Warsaw": {
         "rarity": 82,
@@ -1804,6 +2729,21 @@
         "artist": "chen",
         "id": 195
     },
+    "Bangkok": {
+        "rarity": 84,
+        "artist": "geo8ight_37047",
+        "id": 793
+    },
+    "Bashkortostan": {
+        "rarity": 84,
+        "artist": "chridtina7171",
+        "id": 794
+    },
+    "Bicol Region": {
+        "rarity": 84,
+        "artist": "edgeworth._dl.6_94221",
+        "id": 919
+    },
     "British Ceylon": {
         "rarity": 84,
         "artist": "chen",
@@ -1824,7 +2764,12 @@
         "artist": "chen",
         "id": 465
     },
-    "Georgia (State)": {
+    "Dubna": {
+        "rarity": 84,
+        "artist": "map_1990",
+        "id": 917
+    },
+    "Georgia (State": {
         "rarity": 84,
         "artist": "chen",
         "id": 203
@@ -1844,6 +2789,11 @@
         "artist": "chen",
         "id": 765
     },
+    "Khakassia": {
+        "rarity": 84,
+        "artist": "chen",
+        "id": 964
+    },
     "Kingdom of Burundi": {
         "rarity": 84,
         "artist": "chen",
@@ -1858,6 +2808,16 @@
         "rarity": 84,
         "artist": "chen",
         "id": 229
+    },
+    "Mecklenburg": {
+        "rarity": 84,
+        "artist": "chen",
+        "id": 871
+    },
+    "Municipality of Piraeus": {
+        "rarity": 84,
+        "artist": "srerthe7141st",
+        "id": 887
     },
     "Northwest Territories": {
         "rarity": 84,
@@ -1889,6 +2849,21 @@
         "artist": "chen",
         "id": 261
     },
+    "Valencia": {
+        "rarity": 84,
+        "artist": "chen",
+        "id": 947
+    },
+    "Wallonia": {
+        "rarity": 84,
+        "artist": "chen",
+        "id": 931
+    },
+    "Yucatán": {
+        "rarity": 84,
+        "artist": "chen",
+        "id": 774
+    },
     "Alberta": {
         "rarity": 85,
         "artist": "chen",
@@ -1903,6 +2878,11 @@
         "rarity": 85,
         "artist": "chen",
         "id": 384
+    },
+    "Birmingham": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 982
     },
     "Bucharest": {
         "rarity": 85,
@@ -1924,10 +2904,30 @@
         "artist": "chen",
         "id": 204
     },
+    "Donetsk People's Republic": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 948
+    },
+    "Erfurt": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 995
+    },
     "Hawaii": {
         "rarity": 85,
         "artist": "chen",
         "id": 207
+    },
+    "Kalmykia": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 965
+    },
+    "Kelantan": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 929
     },
     "Kingdom of Kakheti": {
         "rarity": 85,
@@ -1938,6 +2938,16 @@
         "rarity": 85,
         "artist": "chen",
         "id": 492
+    },
+    "Luhansk People's Republic": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 949
+    },
+    "Marquesas Islands": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 922
     },
     "Nevada": {
         "rarity": 85,
@@ -1959,10 +2969,20 @@
         "artist": "chen",
         "id": 760
     },
+    "Sakhalin Oblast": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 780
+    },
     "Sicily": {
         "rarity": 85,
         "artist": "chen",
         "id": 411
+    },
+    "State of Katanga": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 868
     },
     "Transnistria": {
         "rarity": 85,
@@ -1989,6 +3009,11 @@
         "artist": "chen",
         "id": 395
     },
+    "Vladimir Oblast": {
+        "rarity": 85,
+        "artist": "chen",
+        "id": 966
+    },
     "Yukon": {
         "rarity": 85,
         "artist": "chen",
@@ -2003,11 +3028,6 @@
         "rarity": 86,
         "artist": "chen",
         "id": 460
-    },
-    "City of Madrid": {
-        "rarity": 86,
-        "artist": "chen",
-        "id": 366
     },
     "Colorado": {
         "rarity": 86,
@@ -2054,6 +3074,16 @@
         "artist": "chen",
         "id": 544
     },
+    "Liguria": {
+        "rarity": 86,
+        "artist": "chen",
+        "id": 960
+    },
+    "Madrid": {
+        "rarity": 86,
+        "artist": "chen",
+        "id": 366
+    },
     "Manipur Kingdom": {
         "rarity": 86,
         "artist": "chen",
@@ -2089,10 +3119,20 @@
         "artist": "chen",
         "id": 537
     },
+    "Pohnpei": {
+        "rarity": 86,
+        "artist": "chen",
+        "id": 879
+    },
     "Poland": {
         "rarity": 86,
         "artist": "abdo",
         "id": 46
+    },
+    "Portland": {
+        "rarity": 86,
+        "artist": "chen",
+        "id": 800
     },
     "Saint Pierre and Miquelon": {
         "rarity": 86,
@@ -2139,6 +3179,16 @@
         "artist": "chen",
         "id": 332
     },
+    "Tuamotu Islands": {
+        "rarity": 86,
+        "artist": "chen",
+        "id": 880
+    },
+    "Tuscany": {
+        "rarity": 86,
+        "artist": "chen",
+        "id": 941
+    },
     "Tuva Republic": {
         "rarity": 86,
         "artist": "chen",
@@ -2169,10 +3219,20 @@
         "artist": "chen",
         "id": 524
     },
+    "Afghanistan (2004-2021": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 838
+    },
     "Algeria": {
         "rarity": 87,
         "artist": "abdo",
         "id": 108
+    },
+    "Austral Islands": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 921
     },
     "Bermuda": {
         "rarity": 87,
@@ -2204,20 +3264,35 @@
         "artist": "chen",
         "id": 424
     },
-    "Cocos (Keeling) Islands": {
+    "Cocos (Keeling Islands": {
         "rarity": 87,
         "artist": "chen",
         "id": 758
+    },
+    "Cologne": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 983
     },
     "Darfur": {
         "rarity": 87,
         "artist": "chen",
         "id": 530
     },
+    "Elba": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 862
+    },
     "French Polynesia": {
         "rarity": 87,
         "artist": "chen",
         "id": 759
+    },
+    "Gambier Islands": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 920
     },
     "Hamburg": {
         "rarity": 87,
@@ -2233,6 +3308,11 @@
         "rarity": 87,
         "artist": "chen",
         "id": 603
+    },
+    "Krasnodar": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 986
     },
     "Kyiv": {
         "rarity": 87,
@@ -2259,6 +3339,11 @@
         "artist": "abdo",
         "id": 115
     },
+    "North Holland": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 857
+    },
     "Norway": {
         "rarity": 87,
         "artist": "abdo",
@@ -2273,6 +3358,11 @@
         "rarity": 87,
         "artist": "chen",
         "id": 266
+    },
+    "Republic of Ingushetia": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 779
     },
     "Republican Spain": {
         "rarity": 87,
@@ -2289,6 +3379,11 @@
         "artist": "chen",
         "id": 390
     },
+    "Saarland": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 858
+    },
     "South Yemen": {
         "rarity": 87,
         "artist": "chen",
@@ -2304,6 +3399,11 @@
         "artist": "chen",
         "id": 420
     },
+    "Ulster": {
+        "rarity": 87,
+        "artist": "chen",
+        "id": 937
+    },
     "United States Virgin Islands": {
         "rarity": 87,
         "artist": "chen",
@@ -2314,6 +3414,11 @@
         "artist": "chen",
         "id": 197
     },
+    "Abkhazia": {
+        "rarity": 88,
+        "artist": "chen",
+        "id": 450
+    },
     "Adjara": {
         "rarity": 88,
         "artist": "chen",
@@ -2323,6 +3428,11 @@
         "rarity": 88,
         "artist": "chen",
         "id": 572
+    },
+    "Alsace": {
+        "rarity": 88,
+        "artist": "chen",
+        "id": 915
     },
     "Ambazonia": {
         "rarity": 88,
@@ -2374,6 +3484,16 @@
         "artist": "chen",
         "id": 348
     },
+    "East Frisia": {
+        "rarity": 88,
+        "artist": "chen",
+        "id": 936
+    },
+    "Galicia": {
+        "rarity": 88,
+        "artist": "chen",
+        "id": 969
+    },
     "Kazakhstan": {
         "rarity": 88,
         "artist": "abdo",
@@ -2388,6 +3508,11 @@
         "rarity": 88,
         "artist": "abdo",
         "id": 161
+    },
+    "Lorraine": {
+        "rarity": 88,
+        "artist": "chen",
+        "id": 934
     },
     "Maputo": {
         "rarity": 88,
@@ -2409,20 +3534,40 @@
         "artist": "chen",
         "id": 268
     },
+    "Palermo": {
+        "rarity": 88,
+        "artist": "psitalian05",
+        "id": 848
+    },
+    "Pocatello": {
+        "rarity": 88,
+        "artist": "srerthe7141st",
+        "id": 918
+    },
     "Prince Edward Island": {
         "rarity": 88,
         "artist": "chen",
         "id": 271
     },
-    "Republic of Abkhazia": {
+    "Rhode Island": {
         "rarity": 88,
         "artist": "chen",
-        "id": 450
+        "id": 930
+    },
+    "Saxony": {
+        "rarity": 88,
+        "artist": "chen",
+        "id": 796
     },
     "Sint Maarten": {
         "rarity": 88,
         "artist": "chen",
         "id": 321
+    },
+    "Syria (1980-2024": {
+        "rarity": 88,
+        "artist": "chen",
+        "id": 839
     },
     "Tallinn": {
         "rarity": 88,
@@ -2439,7 +3584,7 @@
         "artist": "chen",
         "id": 205
     },
-    "Zürich": {
+    "Zurich": {
         "rarity": 88,
         "artist": "chen",
         "id": 406
@@ -2458,6 +3603,16 @@
         "rarity": 89,
         "artist": "chen",
         "id": 534
+    },
+    "Campania": {
+        "rarity": 89,
+        "artist": "chen",
+        "id": 959
+    },
+    "Canary Islands": {
+        "rarity": 89,
+        "artist": "chen",
+        "id": 369
     },
     "Denver": {
         "rarity": 89,
@@ -2493,11 +3648,6 @@
         "rarity": 89,
         "artist": "abdo",
         "id": 39
-    },
-    "The Canary Islands": {
-        "rarity": 89,
-        "artist": "chen",
-        "id": 369
     },
     "Turks and Caicos Islands": {
         "rarity": 89,
@@ -2634,6 +3784,11 @@
         "artist": "abdo",
         "id": 132
     },
+    "Vojvodina": {
+        "rarity": 90,
+        "artist": "chen",
+        "id": 945
+    },
     "Yerevan": {
         "rarity": 90,
         "artist": "chen",
@@ -2643,6 +3798,11 @@
         "rarity": 91,
         "artist": "burenter",
         "id": 180
+    },
+    "Balearic Islands": {
+        "rarity": 91,
+        "artist": "chen",
+        "id": 368
     },
     "Bern": {
         "rarity": 91,
@@ -2709,6 +3869,11 @@
         "artist": "chen",
         "id": 324
     },
+    "Moravia": {
+        "rarity": 91,
+        "artist": "chen",
+        "id": 990
+    },
     "Myanmar": {
         "rarity": 91,
         "artist": "abdo",
@@ -2731,18 +3896,13 @@
     },
     "Saint Barthélemy": {
         "rarity": 91,
-        "artist": "pacificalts)",
+        "artist": "pacificalts",
         "id": 743
     },
     "Syria": {
         "rarity": 91,
         "artist": "abdo",
         "id": 59
-    },
-    "The Balearic Islands": {
-        "rarity": 91,
-        "artist": "chen",
-        "id": 368
     },
     "Thirteen Colonies": {
         "rarity": 91,
@@ -2773,6 +3933,11 @@
         "rarity": 92,
         "artist": "abdo",
         "id": 287
+    },
+    "Comoros": {
+        "rarity": 92,
+        "artist": "chen",
+        "id": 564
     },
     "Czech Republic": {
         "rarity": 92,
@@ -2844,6 +4009,11 @@
         "artist": "burenter",
         "id": 178
     },
+    "Republic of Theria": {
+        "rarity": 92,
+        "artist": "trueaquamarinccyan",
+        "id": 998
+    },
     "Sarajevo": {
         "rarity": 92,
         "artist": "chen",
@@ -2854,14 +4024,14 @@
         "artist": "abdo",
         "id": 301
     },
-    "The Comoros": {
+    "Tokelau": {
         "rarity": 92,
         "artist": "chen",
-        "id": 564
+        "id": 782
     },
     "Wales": {
         "rarity": 92,
-        "artist": "wikimedia commons",
+        "artist": "chen",
         "id": 210
     },
     "Zanzibar": {
@@ -3314,7 +4484,7 @@
         "artist": "chen",
         "id": 172
     },
-    "Sri lanka": {
+    "Sri Lanka": {
         "rarity": 97,
         "artist": "abdo",
         "id": 92
@@ -3483,6 +4653,11 @@
         "rarity": 98,
         "artist": "abdo",
         "id": 114
+    },
+    "Niue": {
+        "rarity": 98,
+        "artist": "chen",
+        "id": 783
     },
     "Palestine": {
         "rarity": 98,
