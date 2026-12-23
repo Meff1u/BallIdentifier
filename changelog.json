@@ -1,6 +1,14 @@
 {
     "changes": [
         {
+            "timestamp": "1798032174",
+            "type": "dex",
+            "dex": "JoJoDex",
+            "changes": [
+                "Pengu: new spawn art, artist panda8mc329870 → kaleidoskopick"
+            ]
+        },
+        {
             "timestamp": "1796746751",
             "type": "dex",
             "dex": "Ballsdex",
