@@ -1,6 +1,14 @@
 {
     "changes": [
         {
+            "timestamp": "1798407164",
+            "type": "dex",
+            "dex": "Ballsdex",
+            "changes": [
+                "Duchy of Limburg: new spawn art, artist pozie → rodri_1223, the old art moved to Previous arts"
+            ]
+        },
+        {
             "timestamp": "1798403902",
             "type": "dex",
             "dex": "Ballsdex",
