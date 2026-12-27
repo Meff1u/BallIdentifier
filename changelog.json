@@ -1,6 +1,23 @@
 {
     "changes": [
         {
+            "timestamp": "1798403902",
+            "type": "dex",
+            "dex": "Ballsdex",
+            "changes": [
+                "Bhutan: the old art moved to Previous arts",
+                "Kingdom of Saxony: the old art moved to Previous arts",
+                "Libya: the old art moved to Previous arts",
+                "Fiji: new spawn art, artist Arty → chewytapioca, the old art moved to Previous arts",
+                "Saudi Arabia: new spawn art, artist froggo → viet4nh._, the old art moved to Previous arts",
+                "Sri Lanka: new spawn art, artist basedphoenician → haap_, the old art moved to Previous arts",
+                "Barbados: new spawn art, artist .soomlane → graffys_original, the old art moved to Previous arts",
+                "Republic of China: new spawn art, artist notshad0w → lspav, the old art moved to Previous arts",
+                "Kazakhstan: new spawn art, artist verdammt_. → v.xcaniixx, the old art moved to Previous arts",
+                "Portuguese Empire: new spawn art, artist fadewon → mirigyon, the old art moved to Previous arts"
+            ]
+        },
+        {
             "timestamp": "1798032174",
             "type": "dex",
             "dex": "JoJoDex",
