@@ -1,5 +1,5 @@
 const { parseMultipartFormData } = require('../lib/multipart');
-const { identifyBuffer, identifyUrl, getDexData, errorToResponse } = require('../lib/identify-core');
+const { identifyBuffer, identifyUrl, getDexData, alternativesField, errorToResponse } = require('../lib/identify-core');
 
 const RATE_LIMIT_WINDOW_MS = 60 * 1000;
 const RATE_LIMIT_MAX_REQUESTS = 30;
@@ -114,6 +114,7 @@ exports.handler = async (event) => {
                 success: true,
                 country: result.country,
                 diff: result.diff,
+                ...alternativesField(result),
                 extras: getDexData(formData.dex)[result.country]
             });
         }
@@ -134,6 +135,7 @@ exports.handler = async (event) => {
             success: true,
             country: result.country,
             diff: result.diff,
+            ...alternativesField(result),
             extras: result.extras
         });
     } catch (error) {

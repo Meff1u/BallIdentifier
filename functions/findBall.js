@@ -1,5 +1,5 @@
 const { checkApiKey } = require("../lib/api-key");
-const { getAvailableDexes, identifyUrl, errorToResponse } = require("../lib/identify-core");
+const { getAvailableDexes, identifyUrl, alternativesField, errorToResponse } = require("../lib/identify-core");
 
 const CORS_HEADERS = { "Access-Control-Allow-Origin": "*" };
 
@@ -7,6 +7,7 @@ const CORS_HEADERS = { "Access-Control-Allow-Origin": "*" };
  * Identify a ball from an image URL.
  * GET /.netlify/functions/findBall?url=<encoded Discord CDN url>&dex=<dex>
  * Requires x-api-key (or ?api_key=). Response: { success, name, diff, extras }
+ * plus alternatives: [names] when other balls have an art that looks the same.
  */
 exports.handler = async (event) => {
     const authError = checkApiKey(event, event.headers?.["x-api-key"] || event.queryStringParameters?.api_key);
@@ -55,6 +56,7 @@ exports.handler = async (event) => {
                 success: true,
                 name: result.country,
                 diff: result.diff,
+                ...alternativesField(result),
                 extras: result.extras,
             }),
         };

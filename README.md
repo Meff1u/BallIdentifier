@@ -25,6 +25,7 @@ For every dex (`<Dex>` is the exact name from [`assets/jsons/dexes.json`](assets
 | `assets/jsons/<Dex>.json` | Details of every ball | **you** |
 | `assets/dexes/<Dex>/compressed/<Name>.webp` | Small preview for the website | built by the script |
 | `assets/jsons/<Dex>Hashes.json` | Image fingerprint used to identify spawns | built by the script |
+| `assets/jsons/<Dex>Colors.json` | Colors of every art, tell apart balls with the same shape | built by the script |
 | `assets/jsons/previous-arts.json` + `assets/dexes/Ballsdex/previous/<Name>/<n>.webp` | Older Ballsdex arts | **you** (Ballsdex only) |
 
 `<Name>` must be **exactly** the ball's name as the dex bot shows it (same capitals, spaces, accents and emoji), and it must be the same in the file name and in the JSON.

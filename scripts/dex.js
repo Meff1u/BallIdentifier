@@ -12,16 +12,18 @@
  *   assets/dexes/<Dex>/compressed/<Name>.webp   200 px wide preview          (built)
  *   assets/jsons/<Dex>.json                     details: { "<Name>": { rarity, artist, id, ... } }
  *   assets/jsons/<Dex>Hashes.json               perceptual hash of every art (built)
+ *   assets/jsons/<Dex>Colors.json               8x8 color sample of every art (built)
  *   assets/dexes/Ballsdex/previous/<Name>/<n>.webp + assets/jsons/previous-arts.json   older Ballsdex arts
  *
- * The hash pipeline must stay identical to the bot's (utils/helpers.js hashImageBuffer)
- * and the website's (lib/identify-core.js): resize 100x100, flatten on black, PNG, 20-bit precise imageHash.
+ * The hash pipeline must stay identical to the bot's (utils/helpers.js fingerprintImage)
+ * and the website's (lib/identify-core.js): resize 100x100, flatten on black, PNG, 20-bit precise imageHash + the color sample.
  */
 
 const fs = require("fs");
 const path = require("path");
 const sharp = require("sharp");
 const { imageHash } = require("image-hash");
+const { sampleColors } = require("../lib/identify-core");
 
 const ROOT = path.join(__dirname, "..");
 const DEXES_DIR = path.join(ROOT, "assets", "dexes");
@@ -67,11 +69,12 @@ function checkType(value, type) {
     return typeof value === type && (type !== "string" || value.trim() !== "");
 }
 
-async function hashArt(buffer) {
+async function fingerprintArt(buffer) {
     const png = await sharp(buffer).resize(100, 100).flatten({ background: { r: 0, g: 0, b: 0 } }).png().toBuffer();
-    return new Promise((resolve, reject) => {
+    const hash = await new Promise((resolve, reject) => {
         imageHash({ ext: "image/png", data: png }, 20, true, (error, data) => (error ? reject(error) : resolve(data)));
     });
+    return { hash, colors: await sampleColors(png) };
 }
 
 function progress(done, total, label) {
@@ -90,6 +93,7 @@ function checkDex(dex) {
     const data = readJson(path.join(JSONS_DIR, `${dex}.json`), null);
     if (!data) return { errors: [`assets/jsons/${dex}.json is missing`], warnings };
     const hashes = readJson(path.join(JSONS_DIR, `${dex}Hashes.json`), {});
+    const colors = readJson(path.join(JSONS_DIR, `${dex}Colors.json`), {});
     const arts = listArts(dex);
     const artNames = new Set(arts.map((art) => art.name));
     const previews = new Set(listPreviews(dex));
@@ -120,9 +124,11 @@ function checkDex(dex) {
         if (art.ext !== ".png") errors.push(`${path.basename(art.file)}: arts must be .png (npm run dex:build converts it)`);
         if (!previews.has(art.name)) errors.push(`${art.name}: no compressed preview (run npm run dex:build -- "${dex}")`);
         if (!hashes[art.name]) errors.push(`${art.name}: no hash (run npm run dex:build -- "${dex}")`);
+        if (!colors[art.name]) errors.push(`${art.name}: no color sample (run npm run dex:build -- "${dex}")`);
     }
     for (const name of previews) if (!artNames.has(name)) errors.push(`compressed/${name}.webp: preview without an art`);
     for (const name of Object.keys(hashes)) if (!artNames.has(name)) errors.push(`${dex}Hashes.json: hash for "${name}" without an art`);
+    for (const name of Object.keys(colors)) if (!artNames.has(name)) errors.push(`${dex}Colors.json: color sample for "${name}" without an art`);
 
     return { errors, warnings };
 }
@@ -180,6 +186,8 @@ async function buildDex(dex, { all = false } = {}) {
     fs.mkdirSync(previewDir, { recursive: true });
     const hashesFile = path.join(JSONS_DIR, `${dex}Hashes.json`);
     const hashes = readJson(hashesFile, {});
+    const colorsFile = path.join(JSONS_DIR, `${dex}Colors.json`);
+    const colors = readJson(colorsFile, {});
 
     // 1. Every art becomes a .png (the site and the bot load <Name>.png)
     for (const art of listArts(dex)) {
@@ -192,25 +200,26 @@ async function buildDex(dex, { all = false } = {}) {
         await sharp(fs.readFileSync(art.file), { animated: false }).png().toFile(target);
         fs.unlinkSync(art.file);
         delete hashes[art.name]; // rebuild from the new file
+        delete colors[art.name];
         console.log(`  converted ${path.basename(art.file)} -> ${art.name}.png`);
     }
 
-    // 2. Previews and hashes for new or changed arts
+    // 2. Previews, hashes and color samples for new or changed arts
     const arts = listArts(dex).filter((art) => art.ext === ".png");
     const todo = arts.filter((art) => {
         const preview = path.join(previewDir, `${art.name}.webp`);
-        return all || !hashes[art.name] || !fs.existsSync(preview) || fs.statSync(preview).mtimeMs < fs.statSync(art.file).mtimeMs;
+        return all || !hashes[art.name] || !colors[art.name] || !fs.existsSync(preview) || fs.statSync(preview).mtimeMs < fs.statSync(art.file).mtimeMs;
     });
     let done = 0;
     for (const art of todo) {
         const buffer = fs.readFileSync(art.file);
         await sharp(buffer).resize({ width: PREVIEW_WIDTH }).webp().toFile(path.join(previewDir, `${art.name}.webp`));
-        hashes[art.name] = await hashArt(buffer);
+        ({ hash: hashes[art.name], colors: colors[art.name] } = await fingerprintArt(buffer));
         progress(++done, todo.length, art.name);
     }
     console.log(`  ${todo.length} art(s) built, ${arts.length - todo.length} up to date`);
 
-    // 3. Drop previews and hashes whose art is gone
+    // 3. Drop previews, hashes and color samples whose art is gone
     const names = new Set(arts.map((art) => art.name));
     for (const name of listPreviews(dex)) {
         if (names.has(name)) continue;
@@ -222,8 +231,10 @@ async function buildDex(dex, { all = false } = {}) {
         delete hashes[name];
         console.log(`  removed hash of ${name} (no art)`);
     }
+    for (const name of Object.keys(colors)) if (!names.has(name)) delete colors[name];
 
     fs.writeFileSync(hashesFile, JSON.stringify(sortKeys(hashes), null, 2) + "\n");
+    fs.writeFileSync(colorsFile, JSON.stringify(sortKeys(colors), null, 2) + "\n");
 }
 
 /* ---------- main ---------- */

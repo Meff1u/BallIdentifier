@@ -1,6 +1,22 @@
 {
     "changes": [
         {
+            "timestamp": "1798478917",
+            "type": "website",
+            "changes": [
+                "Identify now compares colors too, so balls with the same shape are no longer mixed up (mostly flags in FlagsDex)",
+                "When two balls have exactly the same art (like Syria (1980-2024) and United Arab Republic in FlagsDex), Identify shows both names"
+            ]
+        },
+        {
+            "timestamp": "1798478916",
+            "type": "bot",
+            "changes": [
+                "The Identify command and the Spawn Notifier now compare colors too, so balls with the same shape are no longer mixed up",
+                "When two balls have exactly the same art, the bot shows both names, for example \"Syria (1980-2024) or United Arab Republic\""
+            ]
+        },
+        {
             "timestamp": "1798476835",
             "type": "website",
             "changes": [

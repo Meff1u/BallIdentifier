@@ -1,10 +1,11 @@
 const { checkApiKey } = require("../lib/api-key");
 const { parseMultipartFormData } = require("../lib/multipart");
-const { identifyBuffer, errorToResponse } = require("../lib/identify-core");
+const { identifyBuffer, alternativesField, errorToResponse } = require("../lib/identify-core");
 
 /**
  * Compare an uploaded image (multipart: file, dex) against a dex's hashes.
  * Requires x-api-key. Response: { country, diff }
+ * plus alternatives: [names] when other balls have an art that looks the same.
  */
 exports.handler = async (event) => {
     const authError = checkApiKey(event, event.headers?.["x-api-key"]);
@@ -26,7 +27,7 @@ exports.handler = async (event) => {
         return {
             statusCode: 200,
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ country: result.country, diff: result.diff }),
+            body: JSON.stringify({ country: result.country, diff: result.diff, ...alternativesField(result) }),
         };
     } catch (error) {
         return errorToResponse(error);

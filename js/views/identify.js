@@ -269,7 +269,7 @@ export function createView() {
 
             const name = data.country || data.name;
             if (!name) throw new Error("No match found for this image.");
-            await showResult(forDex, name, Number(data.diff) || 0);
+            await showResult(forDex, [name, ...(Array.isArray(data.alternatives) ? data.alternatives : [])], Number(data.diff) || 0);
             scanner.classList.add("is-done");
             setTimeout(() => {
                 scanner.classList.remove("is-done");
@@ -332,10 +332,14 @@ export function createView() {
         return ["tl", "tr", "bl", "br"].map((c) => h(`span.lock.${c}`, { "aria-hidden": "true" }));
     }
 
-    async function showResult(forDex, name, diff) {
-        let ball = null;
+    /** names: the match, then balls whose art looks the same (usually none) */
+    async function showResult(forDex, names, diff) {
+        const [name] = names;
+        const title = names.join(" or ");
+        let balls = [];
         try {
-            ball = (await getDex(forDex))[name] || null;
+            const data = await getDex(forDex);
+            balls = names.map((ball) => data[ball]).filter(Boolean);
         } catch {
             /* details are optional */
         }
@@ -346,19 +350,26 @@ export function createView() {
         const verdict = { high: "Confident match", warn: "Probable match", low: "Unsure: probably a new spawn art, double-check" }[level];
 
         const fill = h("div.meter-fill");
-        const copyBtn = h("button.btn", { type: "button" }, icon("copy"), h("span", "Copy name"));
-        copyBtn.addEventListener("click", async () => {
-            await copyText(name);
-            copyBtn.replaceChildren(icon("check"), h("span", "Copied"));
-            setTimeout(() => copyBtn.replaceChildren(icon("copy"), h("span", "Copy name")), 1500);
+        const copyBtns = names.map((ball) => {
+            const label = names.length > 1 ? `Copy ${ball}` : "Copy name";
+            const button = h("button.btn", { type: "button" }, icon("copy"), h("span", label));
+            button.addEventListener("click", async () => {
+                await copyText(ball);
+                button.replaceChildren(icon("check"), h("span", "Copied"));
+                setTimeout(() => button.replaceChildren(icon("copy"), h("span", label)), 1500);
+            });
+            return button;
         });
 
         const facts = [];
-        if (ball) {
-            facts.push(["Rarity", `T${ball.rarity}`]);
-            facts.push(["Artist", ball.artist || "Unknown"]);
-            if (DEX_WITH_WAVES.includes(forDex) && ball.wave !== undefined) facts.push(["Wave", String(ball.wave)]);
-            if (ball.id !== undefined) facts.push(["ID", `#${ball.id}`]);
+        if (balls.length) {
+            const either = (values) => [...new Set(values)].join(" or ");
+            const waves = balls.filter((ball) => ball.wave !== undefined);
+            const ids = balls.filter((ball) => ball.id !== undefined);
+            facts.push(["Rarity", either(balls.map((ball) => `T${ball.rarity}`))]);
+            facts.push(["Artist", either(balls.map((ball) => ball.artist || "Unknown"))]);
+            if (DEX_WITH_WAVES.includes(forDex) && waves.length) facts.push(["Wave", either(waves.map((ball) => String(ball.wave)))]);
+            if (ids.length) facts.push(["ID", either(ids.map((ball) => `#${ball.id}`))]);
         }
 
         const art = artUrl(forDex, name);
@@ -366,12 +377,13 @@ export function createView() {
         const againBtn = h("button.btn.btn-primary", { type: "button" }, icon("scan-search"), h("span", "Identify another"));
 
         const { close } = openDialog({
-            title: name,
+            title,
             className: "result-dialog",
             initialFocus: "dialog",
             body: [
                 h("div.result-art.is-locked", img(art, name), lockCorners()),
                 h("p.result-verdict", h("span", { class: `level-${level}` }, verdict), ` · ${forDex}`),
+                names.length > 1 ? h("p.result-verdict", "These balls have the same art, so it can be any of them.") : null,
                 h(
                     "div.meter",
                     { dataset: { level } },
@@ -379,7 +391,7 @@ export function createView() {
                     h("div.meter-track", { role: "meter", "aria-valuemin": "0", "aria-valuemax": "100", "aria-valuenow": String(similarity), "aria-label": "Similarity" }, fill),
                 ),
                 facts.length ? h("dl.facts", facts.map(([k, v]) => h("div", h("dt", k), h("dd", { title: v }, v)))) : null,
-                h("div.result-actions", copyBtn, viewBtn),
+                h("div.result-actions", copyBtns, viewBtn),
             ],
             footer: [againBtn],
         });
