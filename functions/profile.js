@@ -70,7 +70,7 @@ exports.handler = async (event) => {
                     return json(200, { profile: data.profile, viewer });
                 }
                 const { status, data } = await cached(`id:${query.id}`, `/api/profiles/${query.id}`);
-                return json(status, { ...data, viewer }, { headers: status === 200 ? { "Cache-Control": "public, max-age=30" } : {} });
+                return json(status, { ...data, viewer }); // no shared caching: `viewer` is about whoever asks (the data itself is cached above)
             }
             const q = String(query.q || "").trim().slice(0, 40);
             const { status, data } = await cached(`q:${q.toLowerCase()}`, `/api/profiles?q=${encodeURIComponent(q)}`);

@@ -339,10 +339,9 @@ export function createView() {
         if (p.phase === "downloading") label = "Downloading your export from Discord…";
 
         let eta = "";
-        const startedAt = sync.startedAt ? new Date(sync.startedAt).getTime() : null;
-        if (p.phase === "balls" && total && fetched > 0 && startedAt) {
-            const perMs = fetched / Math.max(1, Date.now() - startedAt);
-            const leftMin = Math.ceil((total - fetched) / perMs / 60000);
+        if (p.phase === "balls" && total && Number.isFinite(p.etaMs)) {
+            // The bot works it out from the speed of the last minutes (also right for a sync resumed after a pause)
+            const leftMin = Math.ceil(p.etaMs / 60000);
             eta = leftMin <= 1 ? "Less than a minute left" : `About ${leftMin} min left`;
         } else if (sync.source === "file") {
             eta = "Fast Sync takes a few seconds.";

@@ -1,6 +1,26 @@
 {
     "changes": [
         {
+            "timestamp": "1798476835",
+            "type": "website",
+            "changes": [
+                "Collectors no longer show the previous dex's collectors when you switch dexes quickly",
+                "The time left of a Ballsdex sync that continued after a pause is now right",
+                "If your account is blocked, the website says so again when you use it, instead of only failing",
+                "Link previews of profiles with a $ in the bio or name look right again",
+                "Catch stats asks you to log in again when you were logged out for inactivity, instead of showing an error"
+            ]
+        },
+        {
+            "timestamp": "1798476834",
+            "type": "bot",
+            "changes": [
+                "/ballsdex collection works again for collections imported only with Fast Sync",
+                "Unlinking your Ballsdex account while a sync is being saved now always removes the saved data",
+                "Fast Sync: you can check up to 3 files every 30 minutes, so the Ballsdex limits everyone shares last longer"
+            ]
+        },
+        {
             "timestamp": "1798474834",
             "type": "dex",
             "dex": "FlagsDex",

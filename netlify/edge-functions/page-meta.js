@@ -162,7 +162,8 @@ async function pageMeta(url) {
 
 function setMeta(html, attr, key, value) {
     const pattern = new RegExp(`(<meta ${attr}="${key}" content=")[^"]*(")`);
-    return html.replace(pattern, `$1${escape(value)}$2`);
+    // A function, so "$" in names and bios isn't read as a replacement pattern
+    return html.replace(pattern, (_, before, after) => `${before}${escape(value)}${after}`);
 }
 
 export default async (request, context) => {
@@ -181,7 +182,7 @@ export default async (request, context) => {
     let html = await response.text();
     if (meta.title) {
         // The home page keeps the site's own title and description
-        html = html.replace(/<title>[^<]*<\/title>/, `<title>${escape(`${meta.title} · BallIdentifier`)}</title>`);
+        html = html.replace(/<title>[^<]*<\/title>/, () => `<title>${escape(`${meta.title} · BallIdentifier`)}</title>`);
         html = setMeta(html, "name", "description", meta.description);
         html = setMeta(html, "property", "og:title", meta.title);
         html = setMeta(html, "property", "og:description", meta.description);

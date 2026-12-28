@@ -110,11 +110,14 @@ export function createView() {
     }
 
     async function reloadCollectors({ fresh = false } = {}) {
+        const token = loadToken;
         try {
             const result = await api("collectors", { query: fresh ? { dex, fresh: "1" } : { dex } });
+            if (token !== loadToken) return; // another dex was picked meanwhile
             entries = result.entries || {};
             viewer = result.viewer;
             paint();
+            clearTimeout(refreshTimer);
             if (result.pendingProfiles > 0) refreshTimer = setTimeout(() => visible && reloadCollectors(), 15000);
         } catch {
             /* keep what's shown */
