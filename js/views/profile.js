@@ -96,7 +96,7 @@ export function createView() {
                 "div.card.pf-setup",
                 img(user?.avatarUrl, "", "pf-avatar"),
                 h("h1", "Set up your profile"),
-                h("p.muted", "Show what you collect, your favorite balls and (if you want) your Ballsdex stats. Your profile stays private until you make it public."),
+                h("p.muted", "Show what you collect, your favorite collectibles and (if you want) your Ballsdex stats. Your profile stays private until you make it public."),
                 h("button.btn.btn-primary", { type: "button", onclick: () => openEditor() }, icon("palette"), h("span", "Create my profile")),
             ),
         );
@@ -172,7 +172,7 @@ export function createView() {
     }
 
     function showcaseSection(p) {
-        if (!p.showcase.length) return isSelf() ? hintCard("star", "Showcase", "Pick up to 6 favorite balls from any dex to show here.") : null;
+        if (!p.showcase.length) return isSelf() ? hintCard("star", "Showcase", "Pick up to 6 favorite collectibles from any dex to show here.") : null;
         return h(
             "section.pf-section",
             h("h2.section-title", icon("star"), "Showcase"),
@@ -193,7 +193,7 @@ export function createView() {
 
     function lookingForSection(p) {
         const list = p.lookingFor || [];
-        if (!list.length) return isSelf() ? hintCard("search", "Looking for", "List up to 10 balls or specials you want, with a priority, so others know what to offer you.") : null;
+        if (!list.length) return isSelf() ? hintCard("search", "Looking for", "List up to 10 collectibles or specials you want, with a priority, so others know what to offer you.") : null;
         return h(
             "section.pf-section",
             h("h2.section-title", icon("search"), "Looking for", h("span.subtle", fmt(list.length))),
@@ -345,7 +345,7 @@ export function createView() {
     function collectionsSection(p) {
         if (p.collections === null) return null;
         const specialList = p.specialCollections || [];
-        if (!p.collections.length && !specialList.length) return isSelf() ? hintCard("crown", "Collecting", "You don't collect anything yet. Add yourself to the balls and specials you collect on the Collectors page.", "/collectors") : null;
+        if (!p.collections.length && !specialList.length) return isSelf() ? hintCard("crown", "Collecting", "You don't collect anything yet. Add yourself to the collectibles and specials you collect on the Collectors page.", "/collectors") : null;
         return h(
             "section.pf-section",
             h("h2.section-title", icon("crown"), "Collecting"),
@@ -425,7 +425,7 @@ export function createView() {
         const showDex = h("select.select", { "aria-label": "Dex" }, dexes.map((dex) => h("option", { value: dex, selected: dex === (s.favoriteDex || "Ballsdex") }, dex)));
         const listId = `pf-balls-${Math.random().toString(36).slice(2, 7)}`;
         const ballList = h("datalist", { id: listId });
-        const ballInput = h("input.input", { type: "text", placeholder: "Ball name", autocomplete: "off", spellcheck: false });
+        const ballInput = h("input.input", { type: "text", placeholder: "Collectible name", autocomplete: "off", spellcheck: false });
         ballInput.setAttribute("list", listId);
         const addBtn = h("button.btn", { type: "button" }, icon("plus"), h("span", "Add"));
         let dexNames = [];
@@ -452,7 +452,7 @@ export function createView() {
         }
         function addBall() {
             const name = dexNames.find((n) => n.toLowerCase() === ballInput.value.trim().toLowerCase());
-            if (!name) return toast(`No ball called "${ballInput.value.trim()}" in ${showDex.value}.`, "error");
+            if (!name) return toast(`No collectible called "${ballInput.value.trim()}" in ${showDex.value}.`, "error");
             if (s.showcase.some((item) => item.dex === showDex.value && item.name === name)) return toast("It's already in your showcase.", "info");
             s.showcase.push({ dex: showDex.value, name });
             ballInput.value = "";
@@ -473,7 +473,7 @@ export function createView() {
         const lfDex = h("select.select", { "aria-label": "Dex" }, dexes.map((dex) => h("option", { value: dex, selected: dex === (s.favoriteDex || "Ballsdex") }, dex)));
         const lfListId = `pf-lf-${Math.random().toString(36).slice(2, 7)}`;
         const lfBallList = h("datalist", { id: lfListId });
-        const lfBall = h("input.input", { type: "text", placeholder: "Ball name", autocomplete: "off", spellcheck: false });
+        const lfBall = h("input.input", { type: "text", placeholder: "Collectible name", autocomplete: "off", spellcheck: false });
         lfBall.setAttribute("list", lfListId);
         const lfVersion = h("select.select", { "aria-label": "Version" }, LF_VERSIONS.map(([value, label]) => h("option", { value }, label)));
         const lfSpecial = h("select.select", { "aria-label": "Special", hidden: true });
@@ -532,7 +532,7 @@ export function createView() {
         async function lfChangeDex() {
             const data = await lfDexData(lfDex.value);
             lfBallList.replaceChildren(...[...data.byName.values()].sort((a, b) => a.name.localeCompare(b.name)).map((ball) => h("option", { value: ball.name })));
-            lfBall.placeholder = isBallsdex() ? "Ball name (empty = any countryball)" : "Ball name";
+            lfBall.placeholder = isBallsdex() ? "Ball name (empty = any countryball)" : "Collectible name";
             lfVersion.hidden = !isBallsdex();
             lfFillSpecials();
         }
@@ -564,9 +564,9 @@ export function createView() {
             const dex = lfDex.value;
             const typed = lfBall.value.trim();
             const ball = typed ? (await lfDexData(dex)).byName.get(typed.toLowerCase()) : null;
-            if (typed && !ball) return toast(`No ball called "${typed}" in ${dex}.`, "error");
+            if (typed && !ball) return toast(`No collectible called "${typed}" in ${dex}.`, "error");
             const version = isBallsdex() ? lfVersion.value : "any";
-            if (!ball && (!isBallsdex() || version === "any" || version === "regular")) return toast(isBallsdex() ? "Pick a ball, or choose a special for any countryball." : "Pick a ball.", "error");
+            if (!ball && (!isBallsdex() || version === "any" || version === "regular")) return toast(isBallsdex() ? "Pick a ball, or choose a special for any countryball." : "Pick a collectible.", "error");
             const specialId = version === "special" ? Number(lfSpecial.value) || null : null;
             if (version === "special" && !specialId) return toast("Pick a special.", "error");
             const entry = { dex, ballId: ball ? ball.id : null, version, specialId, priority: lfPriority.value };
@@ -612,16 +612,16 @@ export function createView() {
                     lfCount,
                     lfList,
                     h("div.pf-lf-add", lfDex, lfBall, lfBallList, lfVersion, lfSpecial, lfPriority, lfAdd),
-                    h("p.hint", "Add up to 10 balls or specials you want. Ballsdex also lets you pick a version or a special. Higher priority shows first on your profile."),
+                    h("p.hint", "Add up to 10 collectibles or specials you want. Ballsdex also lets you pick a version or a special. Higher priority shows first on your profile."),
                 ),
                 h(
                     "section.pf-edit-block",
                     h(
                         "label.switch",
-                        h("span", h("b", "Show Ballsdex stats"), h("small.hint", data.ballsdexLinked ? "Totals, specials, catch speed and rankings from your last sync. Never your API key or ball IDs." : "Link your Ballsdex account in the Ballsdex tab first.")),
+                        h("span", h("b", "Show Ballsdex stats"), h("small.hint", data.ballsdexLinked ? "Totals, specials, catch speed and rankings from your last sync. Never your API key or collectible IDs." : "Link your Ballsdex account in the Ballsdex tab first.")),
                         bdxInput,
                     ),
-                    h("label.switch", h("span", h("b", "Show what I collect"), h("small.hint", "The balls you're a collector of, from the Collectors page.")), colInput),
+                    h("label.switch", h("span", h("b", "Show what I collect"), h("small.hint", "The collectibles you're a collector of, from the Collectors page.")), colInput),
                     h(
                         "label.switch",
                         h("span", h("b", "Show my last catches"), h("small.hint", data.ballsdexLinked ? "Your newest Ballsdex catches (refreshed every 15 minutes at most)" : "Link your Ballsdex account in the Ballsdex tab first.")),

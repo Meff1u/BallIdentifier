@@ -123,7 +123,7 @@ export function createView() {
                 "div.t-empty",
                 h("div.empty-icon", icon("gamepad-2", "icon-lg")),
                 h("strong", "Practice catching"),
-                h("p", "Start the simulation. Balls spawn like on a real server: press Catch me, type the name and beat the other players."),
+                h("p", "Start the simulation. Collectibles spawn like on a real server: press Catch me, type the name and beat the other players."),
             ),
         );
     }
@@ -353,7 +353,7 @@ export function createView() {
             starting = false;
             setLocked(false);
             setStartButton("idle");
-            return toast("Couldn't load the balls. Check your connection and try again.", "error");
+            return toast("Couldn't load the collectibles. Check your connection and try again.", "error");
         }
         starting = false;
         running = true;
@@ -475,7 +475,7 @@ export function createView() {
             h(
                 "section",
                 h("h3", icon("users", "icon-sm"), "Other players catching"),
-                h("p.subtle", "Simulated players race you for every ball."),
+                h("p.subtle", "Simulated players race you for every collectible."),
                 radios(
                     "t-catching",
                     [["off", "Off", "Only you"], ["easy", "Easy", "React in 5–10 s"], ["medium", "Medium", "React in 3–5 s"], ["hard", "Hard", "React in 2–3 s"]],
@@ -485,7 +485,7 @@ export function createView() {
             h(
                 "section",
                 h("h3", icon("bot", "icon-sm"), "Bot"),
-                h("p.subtle", "Which dex spawns the balls."),
+                h("p.subtle", "Which dex spawns the collectibles."),
                 h("div.field", h("label.sr-only", { htmlFor: "t-bot" }, "Bot"), botSelect),
                 warning,
             ),

@@ -54,14 +54,14 @@ export function createView() {
     let pendingBall = null; // from a shared link: /arts/<dex>/<ball>
 
     const dexSelect = h("select.select", { "aria-label": "Dex" });
-    const search = h("input.input", { type: "search", placeholder: "Search balls", "aria-label": "Search balls", autocomplete: "off", spellcheck: false, "data-search": "" });
+    const search = h("input.input", { type: "search", placeholder: "Search collectibles", "aria-label": "Search collectibles", autocomplete: "off", spellcheck: false, "data-search": "" });
     const optionsBtn = h("button.btn", { type: "button", "aria-label": "View options" }, icon("sliders-horizontal"), h("span.hide-sm", "View"));
     const addBtn = h("button.btn.btn-primary", { type: "button", hidden: true, "aria-label": "Add New", onclick: () => editEntry(null) }, icon("plus"), h("span.hide-sm", "Add New"));
 
     const metaCount = h("span.num");
     const metaHint = h("span");
     const grid = h("div.arts-grid", { role: "list" });
-    const emptyEl = h("div.empty", { hidden: true }, h("div.empty-icon", icon("search")), h("h2", "No balls found"), h("p", "Try a different spelling or another dex."));
+    const emptyEl = h("div.empty", { hidden: true }, h("div.empty-icon", icon("search")), h("h2", "No collectibles found"), h("p", "Try a different spelling or another dex."));
 
     const el = h(
         "section.view",
@@ -88,7 +88,7 @@ export function createView() {
         grid.toggleAttribute("data-hide-rarity", !settings.showRarity);
         grid.toggleAttribute("data-hide-artist", !settings.showArtist);
         grid.toggleAttribute("data-hide-id", !settings.showID);
-        metaHint.textContent = "Tap a ball for its details";
+        metaHint.textContent = "Tap a collectible for its details";
     }
 
     function effectiveSort() {
@@ -248,7 +248,7 @@ export function createView() {
         pendingBall = null;
         const match = balls.find(([name]) => name.toLowerCase() === wanted);
         if (match) open(match[0]);
-        else toast("That ball isn't in this dex.", "info");
+        else toast("That collectible isn't in this dex.", "info");
     }
 
     const ballPath = (dexName, name) => `/arts/${encodeURIComponent(dexName)}/${encodeURIComponent(name)}`;
@@ -483,7 +483,7 @@ export function createView() {
                 answer = value;
                 dialog.close();
             };
-            const plural = (n) => `${n} ball${n === 1 ? "" : "s"}`;
+            const plural = (n) => `${n} collectible${n === 1 ? "" : "s"}`;
             const dialog = openDialog({
                 title: "Move rarities one down?",
                 body: h(
@@ -492,7 +492,7 @@ export function createView() {
                     h(
                         "ul.shift-options",
                         h("li", h("b", "Only rarer: "), `the ${plural(higher)} rarer than T${rarity} move one down (+1).`),
-                        h("li", h("b", `T${rarity} and rarer: `), `all ${plural(same + higher)} move one down, so ${name} goes before the current T${rarity} balls.`),
+                        h("li", h("b", `T${rarity} and rarer: `), `all ${plural(same + higher)} move one down, so ${name} goes before the current T${rarity} collectibles.`),
                     ),
                 ),
                 footer: [
@@ -524,9 +524,9 @@ export function createView() {
                     h("p.muted", `New art for ${name}. The changelog and what happens to the old art depend on your choice.`),
                     h(
                         "ul.shift-options",
-                        h("li", h("b", "New spawn art: "), ballsdex ? "a new art for the ball. The old art moves to Previous arts (with the details you filled in)." : "a new art for the ball. The old art is replaced."),
+                        h("li", h("b", "New spawn art: "), ballsdex ? "a new art for the collectible. The old art moves to Previous arts (with the details you filled in)." : "a new art for the collectible. The old art is replaced."),
                         h("li", h("b", "Fixed spawn art: "), "a fix of the current art. The old art is replaced and doesn't go to Previous arts."),
-                        ballsdex ? h("li", h("b", "Frame art: "), "a temporary art. The old art is kept aside and doesn't go to Previous arts; you can restore it any time from the ball's window.") : null,
+                        ballsdex ? h("li", h("b", "Frame art: "), "a temporary art. The old art is kept aside and doesn't go to Previous arts; you can restore it any time from the collectible's window.") : null,
                     ),
                 ),
                 footer: [

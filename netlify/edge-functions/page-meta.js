@@ -13,11 +13,11 @@ const DATA_TTL_MS = 10 * 60 * 1000;
 
 const PAGES = {
     arts: ["Spawn Arts", "Every spawn art of every supported dex, with rarity, artist, wave and collectors."],
-    trainer: ["Catch Trainer", "Practice catching: name the ball from its spawn art as fast as you can."],
+    trainer: ["Catch Trainer", "Practice catching: name the collectible from its spawn art as fast as you can."],
     bot: ["BallIdentifier Discord bot", "Identify spawns in two clicks, get spawn and tradesman notifications, track your Ballsdex collection and look up collectors, specials and profiles, right in Discord."],
     "bot/notifier": ["Notifier settings", "Set up Spawn and Tradesman notifications for your Discord servers."],
     "bot/catch-stats": ["Catch stats", "How fast do you catch? Catch times, averages and records for every catch, plus rankings of the fastest catchers."],
-    collectors: ["Collectors", "See who collects which ball in every dex, with verified and unverified collectors, and add yourself as a collector."],
+    collectors: ["Collectors", "See who collects which collectible in every dex, with verified and unverified collectors, and add yourself as a collector."],
     "collectors/specials": ["Special collectors", "See who collects which Ballsdex special, and add yourself as a collector."],
     users: ["Users", "Find BallIdentifier users with a public profile: what they collect, their showcase, what they are looking for and their Ballsdex stats."],
     u: ["Profile", "Public BallIdentifier profiles: what someone collects, their showcase, what they are looking for and their Ballsdex stats."],

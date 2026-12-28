@@ -1,6 +1,6 @@
 # BallIdentifier
 
-Identify any countryball from a spawn image in a second.
+Identify any collectible from a spawn image in a second.
 
 - **Website:** [ballidentifier.xyz](https://ballidentifier.xyz): Identify, Spawn Arts, Catch Trainer, Collectors and Ballsdex stats
 - **Discord bot:** [BallIdentifier-bot](https://github.com/Meff1u/BallIdentifier-bot): right-click a spawn, *Apps → Identify*
@@ -13,7 +13,7 @@ The website and the bot both read the dex data from this repository, so **a merg
 
 ## Contributing dex data
 
-New spawn art out? A rarity changed? A ball got renamed? You can fix it yourself with a pull request.
+New spawn art out? A rarity changed? A collectible got renamed? You can fix it yourself with a pull request.
 
 ### What's where
 
@@ -22,15 +22,15 @@ For every dex (`<Dex>` is the exact name from [`assets/jsons/dexes.json`](assets
 | File | What it is | Who edits it |
 |---|---|---|
 | `assets/dexes/<Dex>/<Name>.png` | The full spawn art | **you** |
-| `assets/jsons/<Dex>.json` | Details of every ball | **you** |
+| `assets/jsons/<Dex>.json` | Details of every collectible | **you** |
 | `assets/dexes/<Dex>/compressed/<Name>.webp` | Small preview for the website | built by the script |
 | `assets/jsons/<Dex>Hashes.json` | Image fingerprint used to identify spawns | built by the script |
-| `assets/jsons/<Dex>Colors.json` | Colors of every art, tell apart balls with the same shape | built by the script |
+| `assets/jsons/<Dex>Colors.json` | Colors of every art, tell apart collectibles with the same shape | built by the script |
 | `assets/jsons/previous-arts.json` + `assets/dexes/Ballsdex/previous/<Name>/<n>.webp` | Older Ballsdex arts | **you** (Ballsdex only) |
 
-`<Name>` must be **exactly** the ball's name as the dex bot shows it (same capitals, spaces, accents and emoji), and it must be the same in the file name and in the JSON.
+`<Name>` must be **exactly** the collectible's name as the dex bot shows it (same capitals, spaces, accents and emoji), and it must be the same in the file name and in the JSON.
 
-### Ball details (`assets/jsons/<Dex>.json`)
+### Collectible details (`assets/jsons/<Dex>.json`)
 
 ```json
 "Poland": {
@@ -44,26 +44,26 @@ For every dex (`<Dex>` is the exact name from [`assets/jsons/dexes.json`](assets
 |---|---|---|---|
 | `rarity` | **yes** | number | The dex's rarity (tier for Ballsdex, e.g. `12`; can be decimal in some dexes) |
 | `artist` | **yes** | text | Spawn art artist |
-| `id` | **yes** | whole number | The ball's ID in the dex; must be unique |
+| `id` | **yes** | whole number | The collectible's ID in the dex; must be unique |
 | `wave` | no | number | e.g. `5` or `5.1` |
 | `common_value` | no | text | e.g. `"150"` |
 | `demand` | no | text | e.g. `"A"` |
-| `cc` | no | text | Balls needed for the collector card, e.g. `"2,800"` |
+| `cc` | no | text | Collectibles needed for the collector card, e.g. `"2,800"` |
 
 Leave out optional fields you don't know. Don't add or edit `collectors`: collectors are managed on the website ([Collectors tab](https://ballidentifier.xyz/#/collectors)), where people add themselves.
 
 ### Common changes
 
-**New spawn art for an existing ball**
+**New spawn art for an existing collectible**
 1. Replace `assets/dexes/<Dex>/<Name>.png` with the new art (PNG, the original size, no extra borders).
 2. Update `artist` in `<Dex>.json` if it changed.
 3. *(Ballsdex)* Keep the old art: save it as the next number in `assets/dexes/Ballsdex/previous/<Name>/` (`1.webp`, `2.webp`, …, oldest first) and add `{ "artist": "...", "until": "Month Year" }` to `previous-arts.json`.
 
-**New ball**
+**New collectible**
 1. Add `assets/dexes/<Dex>/<Name>.png`.
 2. Add its collectible to `<Dex>.json` with at least `rarity`, `artist` and `id`.
 
-**Renamed ball**
+**Renamed collectible**
 Rename the PNG **and** the key in `<Dex>.json` (and in `previous-arts.json` / the `previous` folder for Ballsdex). The script moves the preview and hash.
 
 **Only details changed** (rarity, value, demand, …)
@@ -97,7 +97,7 @@ Can't run the script? Open the pull request anyway and say so: a maintainer will
 
 ### Spotted something but don't want to make a pull request?
 
-[Open an issue](https://github.com/Meff1u/BallIdentifier/issues/new) with the dex, the ball and what's wrong (a screenshot of the spawn helps), or message `@meffiu` on Discord. Spawns the bot can't identify are also reported automatically.
+[Open an issue](https://github.com/Meff1u/BallIdentifier/issues/new) with the dex, the collectible and what's wrong (a screenshot of the spawn helps), or message `@meffiu` on Discord. Spawns the bot can't identify are also reported automatically.
 
 ---
 

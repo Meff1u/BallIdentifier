@@ -344,11 +344,11 @@ async function identifyCard(seed) {
         visual,
         kicker: kickerRow("Spawn identifier"),
         title: "Identify any spawn",
-        subtitle: "Upload or paste a spawn image and get the ball in a second.",
+        subtitle: "Upload or paste a spawn image and get the collectible in a second.",
         chips: [dexIconsRow()],
         rows: [
             row("Dexes", fmt(dexNames().length)),
-            row("Balls known", fmt(totalBalls())),
+            row("Collectibles known", fmt(totalBalls())),
             stats?.identifiedBalls ? row("Spawns identified", fmt(stats.identifiedBalls)) : null,
             stats?.guilds ? row("Discord servers", fmt(stats.guilds)) : null,
         ],
@@ -447,9 +447,9 @@ async function trainerCard(seed) {
         visual,
         kicker: kickerRow("Catch Trainer"),
         title: "Practice catching",
-        subtitle: "Balls spawn at random, other players chat and race you. Be the fastest.",
+        subtitle: "Collectibles spawn at random, other players chat and race you. Be the fastest.",
         chips: [greyChip("Easy"), chip("Medium"), greyChip("Hard")],
-        rows: [row("Dexes", fmt(dexNames().length)), row("Balls to learn", fmt(totalBalls())), row("Spawns every", "5–60 s"), row("After a round", "Your stats")],
+        rows: [row("Dexes", fmt(dexNames().length)), row("Collectibles to learn", fmt(totalBalls())), row("Spawns every", "5–60 s"), row("After a round", "Your stats")],
     });
 }
 
@@ -537,12 +537,12 @@ async function collectorsCard() {
         visual,
         kicker: kickerRow("Collectors"),
         title: "Who collects what",
-        subtitle: `Collectors of every ball in ${dexNames().length} dexes. Add yourself to the balls you collect.`,
+        subtitle: `Collectors of every collectible in ${dexNames().length} dexes. Add yourself to the collectibles you collect.`,
         rows: [
             row("Collectors", fmt(people.size)),
             row("Collections", fmt(claims)),
             row("Verified", fmt(verified)),
-            row("Balls collected", fmt(balls)),
+            row("Collectibles collected", fmt(balls)),
             top[0]?.name ? row("Top collector", `${top[0].name} · ${fmt(top[0].count)}`) : null,
         ],
     });
@@ -673,9 +673,9 @@ async function profileCard(idParam) {
         subtitle: bio ? (bio.length > 90 ? `${bio.slice(0, 88).trimEnd()}…` : bio) : null,
         chips: strip ? [strip] : [],
         rows: [
-            p.collections !== null ? row("Collecting", `${fmt(collecting)} ${collecting === 1 ? "ball" : "balls"}`) : null,
+            p.collections !== null ? row("Collecting", `${fmt(collecting)} ${collecting === 1 ? "collectible" : "collectibles"}`) : null,
             b?.totalBalls !== null && b?.totalBalls !== undefined ? row("Ballsdex balls", fmt(b.totalBalls)) : null,
-            p.lookingFor?.length ? row("Looking for", `${fmt(p.lookingFor.length)} ${p.lookingFor.length === 1 ? "ball" : "balls"}`) : null,
+            p.lookingFor?.length ? row("Looking for", `${fmt(p.lookingFor.length)} ${p.lookingFor.length === 1 ? "collectible" : "collectibles"}`) : null,
             p.catches?.public && p.catches.last30?.count ? row("Catches, 30 days", fmt(p.catches.last30.count)) : null,
             b?.uniqueBalls ? row("Unique", b.dexSize ? `${fmt(b.uniqueBalls)} / ${fmt(b.dexSize)}` : fmt(b.uniqueBalls)) : null,
             b?.specialCount ? row("Specials", fmt(b.specialCount)) : null,
@@ -710,7 +710,7 @@ const notifierCard = async () => {
         visual: logoVisual("Notifier"),
         kicker: kickerRow("Discord bot"),
         title: "Notifier",
-        subtitle: "Get a ping when a countryball spawns or a tradesman shows up, on your own server.",
+        subtitle: "Get a ping when a collectible spawns or a tradesman shows up, on your own server.",
         chips: chips(["Spawn Notifier", "Tradesman Notifier", "Your own message"]),
         rows: [stats?.guilds ? row("Servers", fmt(stats.guilds)) : null, row("Dexes", fmt(dexNames().length)), row("Set up", "On this website"), row("Needs", "Administrator")],
     });

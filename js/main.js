@@ -108,7 +108,7 @@ async function route() {
         if (link.dataset.nav === navName) link.setAttribute("aria-current", "page");
         else link.removeAttribute("aria-current");
     });
-    document.title = name === "identify" ? "BallIdentifier · Identify any ball in a second" : `${ROUTES[name].title} · BallIdentifier`;
+    document.title = name === "identify" ? "BallIdentifier · Identify any collectible in a second" : `${ROUTES[name].title} · BallIdentifier`;
     document.body.dataset.route = name;
 
     let view = views.get(name);

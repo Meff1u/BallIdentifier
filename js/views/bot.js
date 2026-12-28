@@ -16,10 +16,10 @@ const CLIENT_ID = "510775326310268930";
 const INVITE_URL = `https://discord.com/oauth2/authorize?client_id=${CLIENT_ID}`;
 const inviteFor = (guildId) => `${INVITE_URL}&guild_id=${guildId}&disable_guild_select=true`;
 const MAX_MESSAGE = 200;
-const DEFAULT_MESSAGE = "{role} Catch that ball! - **{ball}**";
+const DEFAULT_MESSAGE = "{role} Catch that collectible! - **{ball}**";
 const PLACEHOLDERS = [
     ["{role}", "Pings the role (required)"],
-    ["{ball}", "Ball name"],
+    ["{ball}", "Collectible name"],
     ["{rarity}", "Rarity"],
     ["{artist}", "Artist"],
 ];
@@ -47,7 +47,7 @@ const KINDS = [
         defaultMessage: "{role} The tradesman is here! Selling: {offers}",
         placeholders: [
             ["{role}", "Pings the role (required)"],
-            ["{offers}", "Balls for sale, with prices"],
+            ["{offers}", "Collectibles for sale, with prices"],
         ],
         sample: { "{offers}": "✨ Ethiopia · 3,636 ballsbux, 💀 Tonga · 48,387 ballsbux" },
         replyText: "The tradesman has arrived.",
@@ -146,8 +146,8 @@ export function createView() {
     }
 
     const COMMANDS = [
-        [[h("b", "Identify")], "Right-click a spawn → Apps", "Names the ball in a spawn message, with similarity, rarity and artist. Once every 10 minutes, no cooldown for upvoters.", "Servers"],
-        [[h("b", "Check collections")], "Right-click a member → Apps", "Lists the balls that member is a collector of, in every supported dex.", "Servers"],
+        [[h("b", "Identify")], "Right-click a spawn → Apps", "Names the collectible in a spawn message, with similarity, rarity and artist. Once every 10 minutes, no cooldown for upvoters.", "Servers"],
+        [[h("b", "Check collections")], "Right-click a member → Apps", "Lists the collectibles that member is a collector of, in every supported dex.", "Servers"],
         [[code("/info"), " ", h("span.cmd-arg", "dex"), " ", h("span.cmd-arg", "name or ID")], null, "Rarity, wave, common value, collector requirement and demand tier of one collectible, with a button to see its collectors.", "Anywhere"],
         [[code("/collectors"), " ", h("span.cmd-arg", "dex")], null, "Browse the collectibles of a dex that have collectors, search one by name or ID, and add yourself as a collector with one button.", "Anywhere"],
         [[code("/ballsdex link"), " · ", code("unlink")], null, "Connect your Ballsdex account with Sign in with Ballsdex, or disconnect it (this also deletes your saved collection data).", "Anywhere"],
@@ -179,7 +179,7 @@ export function createView() {
                     h("ol.steps", h("li", "Right-click the spawn message"), h("li", "Choose Apps → Identify"), h("li", "Read the name, rarity and artist")),
                     h(
                         "ul.checks",
-                        h("li", icon("check", "icon-sm"), h("span", "Shows how similar the spawn is to the matched art, and how many balls you've identified so far.")),
+                        h("li", icon("check", "icon-sm"), h("span", "Shows how similar the spawn is to the matched art, and how many collectibles you've identified so far.")),
                         h("li", icon("check", "icon-sm"), h("span", "One identify every 10 minutes. ", h("b", "No cooldown"), " for 12 hours after you upvote the bot.")),
                         h("li", icon("check", "icon-sm"), h("span", "Unsure matches (usually brand-new spawn arts) are reported automatically, so the art gets added quickly.")),
                     ),
@@ -192,7 +192,7 @@ export function createView() {
                 h(
                     "div.feature-copy",
                     featureHead("megaphone", "Spawn Notifier"),
-                    h("p", "Never miss a spawn. When a dex you picked spawns a ball on your server, the bot replies to it with the ball's name and pings your role."),
+                    h("p", "Never miss a spawn. When a dex you picked spawns a collectible on your server, the bot replies to it with the collectible's name and pings your role."),
                     h(
                         "ul.checks",
                         h("li", icon("check", "icon-sm"), h("span", "Pick which dexes to watch and which role to ping.")),
@@ -248,8 +248,8 @@ export function createView() {
                 "Look up any collectible of a supported dex without leaving Discord.",
                 [
                     h("span", code("/info"), " gives rarity, wave, common value, collector requirement and demand tier."),
-                    h("span", code("/collectors"), " lists who owns each collector ball, with search by name or ID."),
-                    h("span", "Right-click a member → Apps → ", h("b", "Check collections"), " to see their collector balls."),
+                    h("span", code("/collectors"), " lists the collectors of each collectible, with search by name or ID."),
+                    h("span", "Right-click a member → Apps → ", h("b", "Check collections"), " to see what they collect."),
                 ],
             ),
             infoCard(

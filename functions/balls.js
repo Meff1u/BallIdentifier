@@ -116,13 +116,13 @@ exports.handler = async (event) => {
                     parameters: {
                         source: "Filter by dex name (e.g., Ballsdex, HistoryDex)",
                         rarity: "Filter by exact rarity number",
-                        id: "Filter by exact ball ID",
+                        id: "Filter by exact collectible ID",
                         sort: "Sort results: rarity-asc, rarity-desc, name, id",
                     },
                     examples: [
-                        "/.netlify/functions/balls - Get all balls",
+                        "/.netlify/functions/balls - Get all collectibles",
                         "/.netlify/functions/balls?source=Ballsdex - Get only Ballsdex balls",
-                        "/.netlify/functions/balls?rarity=1 - Get balls with rarity #1",
+                        "/.netlify/functions/balls?rarity=1 - Get collectibles with rarity #1",
                         "/.netlify/functions/balls?sort=name - Sort alphabetically",
                         "/.netlify/functions/balls?source=HistoryDex&sort=rarity-asc - Combined filters",
                     ],

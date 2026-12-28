@@ -1,6 +1,20 @@
 {
     "changes": [
         {
+            "timestamp": "1798481060",
+            "type": "website",
+            "changes": [
+                "Texts now say collectibles instead of balls, because not every dex has balls"
+            ]
+        },
+        {
+            "timestamp": "1798481059",
+            "type": "bot",
+            "changes": [
+                "Texts and command descriptions now say collectibles instead of balls, because not every dex has balls"
+            ]
+        },
+        {
             "timestamp": "1798478917",
             "type": "website",
             "changes": [

@@ -36,7 +36,7 @@ export function createView() {
                 ? h(
                       "div.card.uc-cta",
                       img(user.avatarUrl, "", "avatar"),
-                      h("p", h("b", "Your profile"), h("span.subtle", "Show what you collect, your favorite balls and your Ballsdex stats.")),
+                      h("p", h("b", "Your profile"), h("span.subtle", "Show what you collect, your favorite collectibles and your Ballsdex stats.")),
                       h("a.btn.btn-sm", { href: `/u/${user.id}` }, icon("user-round", "icon-sm"), h("span", "Open")),
                   )
                 : null,

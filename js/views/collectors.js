@@ -14,7 +14,7 @@ import { createSpecialsPanel } from "./collectors-specials.js";
 const PAGE = 48;
 const FILTERS = [
     { id: "with", label: "With collectors" },
-    { id: "all", label: "All balls" },
+    { id: "all", label: "All collectibles" },
     { id: "mine", label: "Mine" },
 ];
 const STATUS_FILTERS = [
@@ -36,7 +36,7 @@ export function createView() {
     let refreshTimer = null;
 
     const dexSelect = h("select.select", { "aria-label": "Dex" });
-    const search = h("input.input", { type: "search", placeholder: "Search balls", "aria-label": "Search balls", autocomplete: "off", spellcheck: false });
+    const search = h("input.input", { type: "search", placeholder: "Search collectibles", "aria-label": "Search collectibles", autocomplete: "off", spellcheck: false });
     const filterBtns = FILTERS.map((f) => h("button", { type: "button", "aria-pressed": String(f.id === filter), onclick: () => setFilter(f.id) }, f.label));
     const statusBtns = STATUS_FILTERS.map((f) => h("button", { type: "button", "aria-pressed": String(f.id === statusFilter), onclick: () => setStatusFilter(f.id) }, f.label));
     const metaCount = h("span.num");
@@ -60,14 +60,14 @@ export function createView() {
     );
     const specialsPanel = createSpecialsPanel();
     specialsPanel.el.hidden = true;
-    const tabBalls = h("a", { href: "/collectors" }, icon("layers", "icon-sm"), "Balls");
+    const tabBalls = h("a", { href: "/collectors" }, icon("layers", "icon-sm"), "Collectibles");
     const tabSpecials = h("a", { href: "/collectors/specials" }, icon("sparkles", "icon-sm"), "Specials");
     let mode = "balls";
 
     const el = h(
         "section.view",
         { dataset: { view: "collectors" }, "aria-labelledby": "collectors-title" },
-        h("div.page-head", h("h1", { id: "collectors-title" }, "Collectors"), h("p", "Who collects which ball or special. Collect one yourself? Log in and add yourself to it.")),
+        h("div.page-head", h("h1", { id: "collectors-title" }, "Collectors"), h("p", "Who collects which collectible or special. Collect one yourself? Log in and add yourself to it.")),
         h("div.tabs-bar", h("nav.segmented", { "aria-label": "Collectors sections" }, tabBalls, tabSpecials)),
         ballsPanel,
         specialsPanel.el,
@@ -172,14 +172,14 @@ export function createView() {
     function paint() {
         const list = filtered();
         const people = new Set(Object.values(entries).flat().filter((c) => statusFilter === "any" || (c.source === "verified") === (statusFilter === "verified")).map((c) => c.id));
-        metaCount.textContent = `${fmt(list.length)} ${list.length === 1 ? "ball" : "balls"}`;
+        metaCount.textContent = `${fmt(list.length)} ${list.length === 1 ? "collectible" : "collectibles"}`;
         metaHint.textContent = `${fmt(people.size)} collectors in ${dex}`;
         grid.replaceChildren(...list.slice(0, shown).map(card));
         moreBtn.hidden = list.length <= shown;
         emptyEl.hidden = list.length > 0;
         if (!list.length) {
             emptyEl.querySelector("h2").textContent = filter === "mine" ? "You're not a collector here yet" : "No collectors here";
-            emptyEl.querySelector("p").textContent = filter === "with" ? "Switch to All balls to find one and add yourself." : search.value ? "Try a different spelling." : "Pick a ball from All balls and add yourself.";
+            emptyEl.querySelector("p").textContent = filter === "with" ? "Switch to All collectibles to find one and add yourself." : search.value ? "Try a different spelling." : "Pick a collectible from All collectibles and add yourself.";
         }
         filterBtns.forEach((btn, index) => btn.setAttribute("aria-pressed", String(FILTERS[index].id === filter)));
         statusBtns.forEach((btn, index) => btn.setAttribute("aria-pressed", String(STATUS_FILTERS[index].id === statusFilter)));
@@ -251,13 +251,13 @@ export function createView() {
                 actions.replaceChildren(
                     ...[
                         dex === "Ballsdex"
-                            ? h("p.subtle.col-req", `You get Verified if your last Ballsdex sync shows${Number.isFinite(needed) && needed > 0 ? ` at least ${needed} ${ball.name}` : " enough of this ball"}; otherwise (or without a sync) you're added as Unverified.`)
+                            ? h("p.subtle.col-req", `You get Verified if your last Ballsdex sync shows${Number.isFinite(needed) && needed > 0 ? ` at least ${needed} ${ball.name}` : " enough of this collectible"}; otherwise (or without a sync) you're added as Unverified.`)
                             : h("p.subtle.col-req", "You're added as Unverified; the owner can verify you. Max 5 unverified per dex."),
                         addBtn,
                     ].filter(Boolean),
                 );
             } else if (mine.origin === "data" && !viewer?.canModerate) {
-                actions.replaceChildren(h("p.subtle", icon("shield-check", "icon-sm"), " You're on the verified list for this ball."));
+                actions.replaceChildren(h("p.subtle", icon("shield-check", "icon-sm"), " You're on the verified list for this collectible."));
             } else {
                 actions.replaceChildren(h("button.btn.btn-danger", { type: "button", onclick: () => remove(ball, mine) }, icon("trash-2"), h("span", "Remove me")));
             }

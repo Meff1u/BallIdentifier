@@ -58,7 +58,7 @@ export function createView() {
             "ol",
             h("li", "Use the exact file the bot sent, not a screenshot. Screenshots change the image and the result may be off."),
             h("li", "Discord links to images over 6 MB return nothing. That's a hosting limit that can't be bypassed, so upload the file instead."),
-            h("li", "Got a wrong answer? The ball probably has a new art. ", h("a", { href: CONTACT_URL, target: "_blank", rel: "noopener" }, "Let me know on Discord"), " so I can update it."),
+            h("li", "Got a wrong answer? The collectible probably has a new art. ", h("a", { href: CONTACT_URL, target: "_blank", rel: "noopener" }, "Let me know on Discord"), " so I can update it."),
         ),
     );
 
@@ -310,7 +310,7 @@ export function createView() {
         scanner.classList.remove("is-done", "is-drag");
         scanner.classList.add("is-scanning");
         scannerTitle.textContent = "Identifying…";
-        scannerText.textContent = `Comparing with every ball in ${dex}`;
+        scannerText.textContent = `Comparing with every collectible in ${dex}`;
         if (src) {
             if (previewUrl?.startsWith("blob:")) URL.revokeObjectURL(previewUrl);
             previewUrl = src;
@@ -383,7 +383,7 @@ export function createView() {
             body: [
                 h("div.result-art.is-locked", img(art, name), lockCorners()),
                 h("p.result-verdict", h("span", { class: `level-${level}` }, verdict), ` · ${forDex}`),
-                names.length > 1 ? h("p.result-verdict", "These balls have the same art, so it can be any of them.") : null,
+                names.length > 1 ? h("p.result-verdict", "These collectibles have the same art, so it can be any of them.") : null,
                 h(
                     "div.meter",
                     { dataset: { level } },
