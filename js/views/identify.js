@@ -378,7 +378,7 @@ export function createView() {
 
         const { close } = openDialog({
             title,
-            className: "result-dialog",
+            className: names.length > 1 ? "result-dialog is-multi" : "result-dialog",
             initialFocus: "dialog",
             body: [
                 h("div.result-art.is-locked", img(art, name), lockCorners()),

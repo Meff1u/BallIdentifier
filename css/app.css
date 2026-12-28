@@ -934,9 +934,9 @@ kbd { font-family: var(--font-body); font-size: 0.85em; font-weight: 700; paddin
 /* Result (popup) */
 dialog.result-dialog { width: min(460px, calc(100vw - 24px)); }
 .result-dialog .dialog-head { justify-content: center; position: relative; padding-left: 52px; padding-right: 52px; border-bottom: 0; }
-.result-dialog .dialog-head h2 { flex: none; text-align: center; font-size: var(--fs-xl); overflow-wrap: anywhere; }
+.result-dialog .dialog-head h2 { flex: 0 1 auto; text-align: center; font-size: var(--fs-xl); overflow-wrap: anywhere; }
 .result-dialog .dialog-head .icon-btn { position: absolute; right: 8px; top: 10px; }
-.result-dialog .dialog-body { display: grid; gap: var(--space-4); padding-top: var(--space-2); }
+.result-dialog .dialog-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); padding-top: var(--space-2); }
 .result-dialog .dialog-foot .btn { flex: 1; }
 .result-dialog .result-art { width: min(220px, 62vw); justify-self: center; }
 .result-verdict { text-align: center; color: var(--text-3); font-size: var(--fs-sm); margin-top: calc(var(--space-1) * -1); }
@@ -973,6 +973,12 @@ dialog.result-dialog { width: min(460px, calc(100vw - 24px)); }
 .facts dd { margin: 2px 0 0; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 .result-actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+/* Several balls with the same art: long names wrap, one button per row */
+.result-dialog.is-multi .dialog-head h2 { font-size: var(--fs-lg); text-wrap: balance; }
+.result-dialog.is-multi .facts dd { white-space: normal; overflow-wrap: anywhere; }
+.result-dialog.is-multi .result-actions { grid-template-columns: minmax(0, 1fr); }
+.result-dialog.is-multi .result-actions .btn { white-space: normal; line-height: 1.25; padding-block: var(--space-2); }
+.result-dialog.is-multi .result-actions .icon { flex: none; }
 
 /* ==========================================================================
    Spawn Arts
