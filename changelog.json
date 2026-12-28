@@ -1,6 +1,19 @@
 {
     "changes": [
         {
+            "timestamp": "1798474834",
+            "type": "dex",
+            "dex": "FlagsDex",
+            "changes": [
+                "Added 236 new collectibles",
+                "New spawn arts: Buganda, County of Edessa, Czechoslovakia, German Empire, Grand Duchy of Lithuania, Imamate of Futa Jallon, Kushan Empire, Malacca Sultanate, Median Empire, New Republic of Brazil, Phoenicia, Polish-Lithuanian Commonwealth, Rhodesia, Second Bulgarian Empire, Wales, Warsaw Pact",
+                "Better quality spawn arts for 12 collectibles (including Germany, Italy, Japanese Empire, Poland and Scotland)",
+                "Renamed: Crimean Tatar → Crimean Tartars, City of Madrid → Madrid, French Empire → Second French Empire, Korea → Korean Empire, People's Republic of Romania → Romanian People's Republic, Republic of Abkhazia → Abkhazia, Sassanid Empire → Sasanian Empire, Scandinavia → Kalmar Union, Sri lanka → Sri Lanka, The Balearic Islands → Balearic Islands, The Canary Islands → Canary Islands, The Comoros → Comoros, Turkey → Türkiye, Zürich → Zurich",
+                "Removed Al Qaeda",
+                "Updated rarity of German Empire (8 → 12) and Grand Duchy of Lithuania (23 → 44)"
+            ]
+        },
+        {
             "timestamp": "1798407164",
             "type": "dex",
             "dex": "Ballsdex",
