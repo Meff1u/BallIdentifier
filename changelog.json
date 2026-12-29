@@ -1,6 +1,21 @@
 {
     "changes": [
         {
+            "timestamp": "1798502154",
+            "type": "website",
+            "changes": [
+                "The \"Nobody has added themselves yet\" text in Collectors is displayed correctly"
+            ]
+        },
+        {
+            "timestamp": "1798502153",
+            "type": "bot",
+            "changes": [
+                "The Spawn Notifier no longer skips spawns that appear right after the bot restarts",
+                "Some known spawn arts, for example Alash Autonomy (FlagsDex) and Replay (JoJoDex), are no longer reported as unknown"
+            ]
+        },
+        {
             "timestamp": "1798481060",
             "type": "website",
             "changes": [

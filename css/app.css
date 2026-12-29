@@ -1572,6 +1572,7 @@ a.server:hover > .icon { color: var(--accent-text); }
 }
 .col-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); max-height: min(50vh, 420px); overflow-y: auto; }
 .col-list li { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: var(--space-3); align-items: center; padding: var(--space-2); border-radius: var(--r-md); background: var(--surface-2); }
+.col-list li.subtle { display: block; padding: var(--space-3); } /* "Nobody has added themselves yet." */
 .col-person { display: grid; min-width: 0; }
 .col-person b, .col-person span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .col-tags { display: flex; align-items: center; gap: var(--space-1); }
