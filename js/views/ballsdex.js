@@ -294,7 +294,7 @@ export function createView() {
                     "p.callout.callout-warning",
                     { style: { "margin-top": "16px" } },
                     icon("clock", "icon-sm"),
-                    h("span", `Sync paused at ${fmt(sync.pausedFetched || 0)} balls: today's Ballsdex API requests ran out. It continues by itself ${sync.resumeAt ? timeAgo(sync.resumeAt) : "later"}, nothing is lost.`),
+                    h("span", `Sync paused at ${fmt(sync.pausedFetched || 0)} balls: ${pauseReason(sync)}. It continues by itself ${sync.resumeAt ? timeAgo(sync.resumeAt) : "later"}, nothing is lost.`),
                 ),
             );
         }
@@ -323,6 +323,13 @@ export function createView() {
         }
         parts.push(summary ? statsGrid(summary) : noData());
         body.replaceChildren(...parts);
+    }
+
+    /** Why a sync is paused (sync.pausedReason from the bot). */
+    function pauseReason(sync) {
+        if (sync.pausedReason === "ballsdex") return "the Ballsdex API isn't responding";
+        if (sync.pausedReason === "database") return "BallIdentifier's database isn't responding";
+        return "today's Ballsdex API requests ran out";
     }
 
     /** Progress of a running sync: pages of up to 50 balls, paced by the Ballsdex rate limit. */
@@ -1297,7 +1304,7 @@ export function createView() {
         if (!next || next.sync?.inProgress) return;
         if (before?.sync?.inProgress) {
             if (next.sync?.cancelled) toast("Sync cancelled. You can start a new one in 5 minutes.", "info");
-            else if (next.sync?.paused) toast("Sync paused: today's Ballsdex API requests ran out. It continues by itself, nothing is lost.", "info", 8000);
+            else if (next.sync?.paused) toast(`Sync paused: ${pauseReason(next.sync)}. It continues by itself, nothing is lost.`, "info", 8000);
             else if (next.sync?.error) toast(`${next.sync.source === "file" ? "Fast Sync" : "Sync"} failed: ${next.sync.error}`, "error");
             else toast(`${next.sync?.source === "file" ? "Imported" : "Synced"} ${fmt(next.sync?.ballCount ?? next.collection?.ballCount)} balls.`, "success");
             refreshNotifications();

@@ -1,6 +1,21 @@
 {
     "changes": [
         {
+            "timestamp": "1798503137",
+            "type": "website",
+            "changes": [
+                "A paused Ballsdex sync now shows why it was paused"
+            ]
+        },
+        {
+            "timestamp": "1798503136",
+            "type": "bot",
+            "changes": [
+                "When Ballsdex stops responding during a sync, the sync keeps its progress and continues by itself instead of failing",
+                "Bot restarts no longer make a running Ballsdex sync start over"
+            ]
+        },
+        {
             "timestamp": "1798502154",
             "type": "website",
             "changes": [
