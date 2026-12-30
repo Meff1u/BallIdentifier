@@ -1,6 +1,16 @@
 {
     "changes": [
         {
+            "timestamp": "1798632694",
+            "type": "dex",
+            "dex": "Ballsdex",
+            "changes": [
+                "British Empire: new spawn art, artist Cattitan → tubula, the old art moved to Previous arts",
+                "Afghanistan: new spawn art, artist spommagetti & trashcancat → viet4nh._, the old art moved to Previous arts",
+                "Algeria: new spawn art, artist garsigars → bvllxan, the old art moved to Previous arts"
+            ]
+        },
+        {
             "timestamp": "1798503137",
             "type": "website",
             "changes": [
