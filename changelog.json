@@ -1,6 +1,14 @@
 {
     "changes": [
         {
+            "timestamp": "1798684825",
+            "type": "dex",
+            "dex": "Ballsdex",
+            "changes": [
+                "Removed Game Token"
+            ]
+        },
+        {
             "timestamp": "1798632694",
             "type": "dex",
             "dex": "Ballsdex",
